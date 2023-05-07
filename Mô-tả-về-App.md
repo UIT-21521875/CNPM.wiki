@@ -57,7 +57,7 @@
 * Tích điểm theo thời gian thuê (1 ngày=1 điểm)
 * Cập nhật các chương trình khuyến mãi, ưu đãi
 * Lưu trữ thông tin các gói thuê vip của khách hàng (VIP member, Gold member, Unlimited member, Old member)
-* Chuyển đổi điểm thành lượt thuê miễn phí
+* Chuyển đổi điểm thành lượt thuê miễn phí (100 điểm=1 lần free)
 ## Quản lý nhân viên
 * Lưu trữ thông tin nhân viên (mã nhân viên, mã chức vụ, họ tên, thông tin liên hệ)
 * Chấm công cho nhân viên
