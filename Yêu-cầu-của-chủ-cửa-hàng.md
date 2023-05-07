@@ -11,7 +11,7 @@
 * Nếu người thuê trả đĩa game trước thời hạn thuê thì cửa hàng không trả lại tiền mà người thuê đã thanh toán, chỉ trả lại tiền cọc
 * Voucher, chương trình khách hàng thân thiết, thuê trọn gói(thẻ tháng)/ 500k->thuê thoải mái game trong ds(thuê lần lượt)
 * Giảm cọc 50% sau 3 tháng ( gói thuê tháng)
-* Có hệ thống tích điểm ( 1 ngày=10 điểm, có thể cho thuê bằng điểm)
+* Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
 * Cửa hàng dùng máy tính quản lý 
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi (đã cho thuê hay chưa)
