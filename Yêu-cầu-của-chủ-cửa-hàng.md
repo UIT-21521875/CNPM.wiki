@@ -7,17 +7,24 @@
 * Thuê tối đa là 60 ngày
 * Thuê càng nhiều, giá thuê càng giảm(lưu lại thông tin khách hàng)
 * Người thuê cần thanh toán trước
+* Có thể thanh toán bằng tiền mặt, ví điện tử hoặc thẻ tín dụng
 * Nếu người thuê trả đĩa game trước thời hạn thuê thì cửa hàng không trả lại tiền mà người thuê đã thanh toán, chỉ trả lại tiền cọc
 * Voucher, chương trình khách hàng thân thiết, thuê trọn gói(thẻ tháng)/ 500k->thuê thoải mái game trong ds(thuê lần lượt)
 * Giảm cọc 50% sau 3 tháng ( gói thuê tháng)
 * Có hệ thống tích điểm ( 1 ngày=10 điểm, có thể cho thuê bằng điểm)
-* Thống kê số lượng của game
+* Cửa hàng dùng máy tính quản lý 
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi (đã cho thuê hay chưa)
   * Thời gian thuê
   * Thời hạn thuê 
   * Thông tin người thuê
-* Quản lý kho hàng
+  * Chi tiết hóa đơn
+* Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
+* Thống kê số lượng đĩa game
+* Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
+* Nhân viên cửa hàng được phân quyền theo chức vụ
+* Lương nhân viên được tính theo giờ hoặc full time và theo chức vụ
+* Thưởng phạt của nhân viên dựa theo cảm tính của chủ
 * Cần Website hiển thị dịch vụ cho thuê videogames (chỉ xem và đặt trước)
 * Người thuê có thể truy cập vào website để xem thông tin( tên, giá, danh sách, ..)
 * Có thể tới tận nơi để thuê hoặc đặt online và giao hàng tận nơi
