@@ -54,7 +54,7 @@
 * Gửi email/SMS thông báo thông tin  khuyến mại/chúc mừng sinh nhật/lên hạng gói
 ## Quản lý chương trình khuyến mãi, tích điểm
 * Lưu trữ thông tin tích điểm của khách hàng
-* Tích điểm theo thời gian thuê (1 ngày=10 điểm)
+* Tích điểm theo thời gian thuê (1 ngày=1 điểm)
 * Cập nhật các chương trình khuyến mãi, ưu đãi
 * Lưu trữ thông tin các gói thuê vip của khách hàng (VIP member, Gold member, Unlimited member, Old member)
 * Chuyển đổi điểm thành lượt thuê miễn phí
