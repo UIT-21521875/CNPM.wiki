@@ -6,7 +6,7 @@
 * Giao diện thân thiện và dễ sử dụng: Cần có giao diện thân thiện và dễ sử dụng để người dùng có thể dễ dàng thuê trò chơi mà mình muốn.
 * Hỗ trợ khách hàng: Hỗ trợ khách hàng 24/7 để giải đáp các thắc mắc của người dùng.
 * Tính năng lưu trữ: Cung cấp tính năng lưu trữ trực tuyến để người dùng có thể lưu trữ các trò chơi mà họ đã thuê.
-* Hệ thống tích điểm: Người dùng được tích điểm mỗi khi thuê game (100d=10 điểm)
+* Hệ thống tích điểm: Người dùng được tích điểm mỗi khi thuê game (1 ngày=10 điểm)
 * Hệ thống gói thuê vip: Người dùng có thể mua các gói thuê vip từ đó sẽ nhận được một số ưu đãi lớn hơn (VIP member, Gold member, Unlimited member) và có một gói Old member dành cho người dùng đã hoạt động lâu và thuê nhiều game
 * Tính năng giỏ hàng: Có thể cho phép người dùng thuê nhiều game cùng một lúc
 * Kiểm soát quá trình cho thuê: Hiển thị trạng thái của các trò chơi (Busy hoặc Available), thời gian thuê, thời hạn thuê, thông tin người thuê (họ tên, sdt,địa chỉ,...)
