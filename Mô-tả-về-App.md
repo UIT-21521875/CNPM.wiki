@@ -1,5 +1,5 @@
 ## Quản lý sản phẩm
-* Cập nhật thông tin sản phẩm .
+* Cập nhật thông tin sản phẩm (Mã sản phẩm, tên sản phẩm, nền tảng, loại trò chơi, giá cả,...)
 * Lưu trữ lượng data lớn
 * Tra cứu sản phẩm (qua mã sản phẩm).
 * Tự động cập nhật mã sản phẩm, hiển thị trạng thái của trò chơi (Busy hoặc Available), thời gian thuê, thời hạn thuê, thông tin người thuê (họ tên, sdt,địa chỉ,...)
@@ -13,10 +13,25 @@
 * Kiểm kho theo sản phẩm/danh mục/toàn bộ
 * Kiểm tra số lượng sản phẩm tồn kho
 * Theo dõi sản phẩm một cách chi tiết
+  * Mã sản phẩm
+  * Tình trạng (Tốt, Có vết xước, hư hại)
+  * Ngày nhập kho
+  * Ngày xuất kho
+  * Mã nhân viên lấy sản phẩm
 ## Quản lý bán hàng tại cửa hàng
 * Kiểm tra số lượng tồn kho của sản phẩm khi bán hàng
 * Bán hàng, trả hàng 
+* Lập hóa đơn
+  * Mã hóa đơn
+  * Ngày giờ hóa đơn
+  * Mã sản phẩm
+  * Giá thuê từng sản phẩm
+  * Số lượng sản phẩm
+  * Tiền cọc
+  * Ghi chú
+  * Tổng tiền
 * Kết nối máy in
+* Lưu trữ và tra cứu hóa đơn
 * Tính doanh số, lợi nhuận 
 * Cập nhật thông tin khách hàng
 * Tự động tính chiết khấu
@@ -41,5 +56,17 @@
 * Tích điểm theo thời gian thuê (1 ngày=10 điểm)
 * Cập nhật các chương trình khuyến mãi, ưu đãi
 * Chuyển đổi điểm thành lượt thuê miễn phí
+## Quản lý nhân viên
+* Lưu trữ thông tin nhân viên (mã nhân viên, mã chức vụ, họ tên, thông tin liên hệ)
+* Chấm công cho nhân viên
+* Cập nhật tình trạng nhân viên (Vắng, Vắng có phép, Không vắng) 
+* Tính lương nhân viên theo tháng
+  * Mã nhân viên
+  * Mã chức vụ
+  * Họ Tên
+  * Số giờ làm trong tháng
+  * Chế độ thưởng/phạt
+  * Tiền lương
+
 
 
