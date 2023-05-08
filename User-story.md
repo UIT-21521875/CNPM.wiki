@@ -19,6 +19,12 @@
   * Thời hạn thuê 
   * Thông tin người thuê
   * Chi tiết hóa đơn
+
+
+
+
+
+
 * Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
 * Thống kê số lượng đĩa game
 * Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
