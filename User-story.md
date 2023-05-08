@@ -1,6 +1,6 @@
 * Người thuê gửi yêu cầu đăng ký thuê - giữ videogames trong vòng 12h cho việc đặt trước
 * Người thuê cần cung cấp số CMND/CCCD để tránh trường hợp mất đĩa game
-* Người thuê cần đặt cọc ( giá tùy theo bộ - tình trạng,..) thuê theo giá thuê ( thuê theo ngày)
+* Người thuê cần đặt cọc tiền thuê theo giá thuê  thuê theo ngày ( giá tùy theo bộ - tình trạng,..)
 * Nếu thuê nhiều hơn 3 ngày thì có giá ưu đãi hơn
 * Nếu thuê nhiều hơn 7 ngày ưu đãi hơn nữa
 * Nếu thuê nhiều hơn 30 ngày sẽ áp dụng chương trình khuyến mãi 
@@ -19,12 +19,6 @@
   * Thời hạn thuê 
   * Thông tin người thuê
   * Chi tiết hóa đơn
-
-
-
-
-
-
 * Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
 * Thống kê số lượng đĩa game
 * Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
