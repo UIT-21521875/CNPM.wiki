@@ -9,7 +9,8 @@
 * Người thuê cần thanh toán trước
 * Có thể thanh toán bằng tiền mặt, ví điện tử hoặc thẻ tín dụng
 * Nếu người thuê trả đĩa game trước thời hạn thuê thì cửa hàng không trả lại tiền mà người thuê đã thanh toán, chỉ trả lại tiền cọc
-* Voucher, chương trình khách hàng thân thiết, thuê trọn gói(thẻ tháng)/ 500k->thuê thoải mái game trong ds(thuê lần lượt)
+# Voucher, chương trình khách hàng thân thiết, thuê trọn gói(thẻ tháng)/ 500k->thuê thoải mái game trong ds(thuê lần lượt)
+* abc
 * Giảm cọc 50% sau 3 tháng ( gói thuê tháng)
 * Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
 * Cửa hàng dùng máy tính quản lý 
