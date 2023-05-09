@@ -1,17 +1,20 @@
+I. Tổng quan về dịch vụ cho thuê videogame
+
+   Cho thuê videogame là một dịch vụ mới mẻ nhưng tiềm năng để phát triển trong tương lai. Dịch vụ này giúp người dùng trải nghiệm nhiều loại videogame với chi phí thấp hơn so với việc mua game mới. Điều này hấp dẫn đặc biệt đối với những người yêu thích videogame, nhưng không muốn bỏ ra nhiều tiền để mua các tựa game mới nhất.
+
+II. Chi tiết về dịch vụ
+   Đăng ký thuê và giữ videogame
+    Đăng ký thuê và giữ videogames trong vòng 12 giờ là một trong những yêu cầu quan trọng của người thuê khi sử dụng dịch vụ cho thuê videogames. Khi khách hàng đăng ký thuê videogame, họ có thể chọn các trò chơi yêu thích và đặt trước để đảm bảo rằng trò chơi đó sẽ được giữ trong vòng 12 giờ. Tuy nhiên, việc giữ videogames trong vòng 12 giờ có thể gây ra nhiều vấn đề cho các cửa hàng cho thuê videogames và khách hàng.
+
+Một vấn đề có thể xảy ra là khách hàng đăng ký thuê nhiều trò chơi trong một lần và giữ chúng trong vòng 12 giờ, làm giảm khả năng các trò chơi được cho thuê cho khách hàng khác. Điều này có thể dẫn đến mất mát doanh thu của cửa hàng cho thuê videogames. Do đó, cần giới hạn số lượng trò chơi mà khách hàng có thể đăng ký và giữ trong vòng 12 giờ, cụ thể là mỗi khách hàng sẽ được đặt trước 2 trò chơi với mỗi tài khoảng.
+
+Một vấn đề khác là khách hàng có thể đăng ký và giữ một trò chơi, nhưng không đến lấy nó. Điều này làm mất đi cơ hội cho các khách hàng khác thuê trò chơi đó và làm giảm doanh thu của cửa hàng. Do đó, cần có một chính sách cụ thể đối với khách hàng không đến lấy trò chơi của mình sau khi đăng ký và giữ trong vòng 12 giờ là nếu số lần không lấy trò chơi khi đặt trước quá 3 lần thì hệ thống sẽ đưa mã khách hàng của khách đó vào danh sách vĩnh viễn không được đặt trước nữa
+
+Ngoài ra, cần có quy trình đặt trước đơn giản và thuận tiện để khách hàng có thể đăng ký và giữ videogames một cách dễ dàng. Hệ thống đăng ký và giữ trò chơi sẽ được đồng bộ liên tục từ website chính của cửa hàng với hệ thống quản lí của cửa hàng cho thuê videogames để đảm bảo rằng khách hàng có thể đặt trước trò chơi một cách dễ dàng, tiện lợi và không bị thất thoát đơn đặt trước.
 
 
-* Người thuê gửi yêu cầu đăng ký thuê - giữ videogames trong vòng 12h cho việc đặt trước
 
-* Người thuê cần cung cấp số CMND/CCCD để tránh trường hợp mất đĩa game
-* Người thuê cần đặt cọc tiền thuê theo giá thuê  thuê theo ngày ( giá tùy theo bộ - tình trạng,..)
-* Nếu thuê nhiều hơn 3 ngày thì có giá ưu đãi hơn
-* Nếu thuê nhiều hơn 7 ngày ưu đãi hơn nữa
-* Nếu thuê nhiều hơn 30 ngày sẽ áp dụng chương trình khuyến mãi 
-* Thuê tối đa là 60 ngày
-* Thuê càng nhiều, giá thuê càng giảm(lưu lại thông tin khách hàng)
-* Người thuê cần thanh toán trước
-* Có thể thanh toán bằng tiền mặt, ví điện tử hoặc thẻ tín dụng
-* Nếu người thuê trả đĩa game trước thời hạn thuê thì cửa hàng không trả lại tiền mà người thuê đã thanh toán, chỉ trả lại tiền cọc
+
 # Voucher, chương trình khách hàng thân thiết, thuê trọn gói(thẻ tháng)/ 500k->thuê thoải mái game trong ds(thuê lần lượt)
 * abc
 * Giảm cọc 50% sau 3 tháng ( gói thuê tháng)
