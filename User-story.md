@@ -29,11 +29,24 @@ Ngoài ra, cần có quy trình đặt trước đơn giản và thuận tiện 
 * Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
 * Thống kê số lượng đĩa game
 * Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
-
+## Phân tích chi tiết về yêu cầu:
 * Nhân viên cửa hàng được phân quyền theo chức vụ
+  * Xác định các chức vụ: Cần xác định các chức vụ trong cửa hàng như quản lý, nhân viên bán hàng, nhân viên dịch vụ khách hàng, nhân viên giao hàng,v.v.
+  * Phân quyền truy cập: Mỗi chức vụ sẽ có mức độ truy cập và quyền hạn khác nhau. Ví dụ, quản lý có quyền truy cập và điều chỉnh tất cả các khía cạnh của cửa hàng, trong khi nhân viên bán hàng chỉ có quyền xem và cập nhật thông tin bán hàng.
+  * Hạn chế truy cập: Hệ thống cần hạn chế truy cập dựa trên chức vụ, để đảm bảo rằng nhân viên chỉ có thể truy cập vào những khu vực và thông tin liên quan đến công việc của họ.
+  * Đăng nhập và xác thực: Mỗi nhân viên cần có tài khoản đăng nhập riêng để truy cập vào hệ thống. Quá trình đăng nhập và xác thực cần đảm bảo an toàn để tránh truy cập trái phép.
 * Lương nhân viên được tính theo giờ hoặc full time và theo chức vụ
+  * Tính lương theo giờ hoặc full time: Hệ thống cần tính toán lương cho nhân viên dựa trên số giờ làm việc hoặc theo hình thức làm việc full time. Thông tin về số giờ làm việc của nhân viên có thể được ghi nhận thông qua hệ thống chấm công hoặc nhập liệu từ nhân viên.
+  * Tính lương theo chức vụ: Mỗi chức vụ sẽ có mức lương cố định hoặc mức lương cơ bản khác nhau. Hệ thống cần có chức năng xác định mức lương tương ứng với chức vụ của nhân viên và tính toán tổng lương dựa trên mức lương và số giờ làm việc.
 * Thưởng phạt của nhân viên dựa theo cảm tính của chủ
-* Cần Website hiển thị dịch vụ cho thuê videogames (chỉ xem và đặt trước)
-* Người thuê có thể truy cập vào website để xem thông tin( tên, giá, danh sách, ..)
+  * Thưởng phạt dựa trên cảm tính của chủ: Hệ thống cần cho phép chủ cửa hàng thực hiện thưởng hoặc phạt nhân viên dựa trên các tiêu chí mà chủ tự định nghĩa, có thể là hiệu suất làm việc, đạt được mục tiêu, phản hồi tích cực từ khách hàng, v.v. Cần có chức năng ghi nhận và theo dõi thông tin về thưởng và phạt cho mỗi nhân viên.
+* Cần Website hiển thị dịch vụ cho thuê videogames (chỉ xem và đặt trước), người thuê có thể truy cập vào website để xem thông tin( tên, giá, danh sách, ..)
+  * Hiển thị thông tin: Website cần hiển thị thông tin chi tiết về các dịch vụ cho thuê videogames, bao gồm tên, giá, danh sách các trò chơi có sẵn, mô tả, hình ảnh, đánh giá, v.v.
+  * Chức năng xem và đặt trước: Người dùng cần có khả năng xem thông tin về các trò chơi và có thể đặt trước cho thuê trên website.
+  * Quản lý đơn hàng: Hệ thống cần có tính năng quản lý đơn hàng, bao gồm xác nhận đơn hàng, theo dõi tình trạng đơn hàng, cập nhật lịch trình giao hàng, v.v.
+  * Giao diện thân thiện và dễ sử dụng: Website cần có giao diện người dùng thân thiện, dễ sử dụng và tương thích với các thiết bị di động để người dùng có thể dễ dàng truy cập và sử dụng.
 * Có thể tới tận nơi để thuê hoặc đặt online và giao hàng tận nơi
+  * Đặt hàng và giao hàng: Người thuê có thể đặt hàng trực tuyến và chọn dịch vụ giao hàng tận nơi. Hệ thống cần có tính năng xác nhận đơn hàng và theo dõi quá trình giao hàng, cập nhật thông tin tình trạng đơn hàng để khách hàng có thể biết được thời gian dự kiến giao hàng và theo dõi tình trạng đơn hàng.
 * Trường hợp người thuê sử dụng dịch vụ giao hàng tận nơi thì người thuê cần quay video lúc mở hàng để tránh trường hợp hàng bị hư hại và phải chịu đền bù
+  * Quay video mở hàng: Trong trường hợp người thuê sử dụng dịch vụ giao hàng tận nơi, hệ thống có thể yêu cầu người thuê quay video khi mở hàng để bảo đảm rằng hàng hóa không bị hư hỏng trong quá trình vận chuyển. Người thuê có thể gửi video qua hệ thống hoặc sử dụng ứng dụng chia sẻ video để lưu trữ bằng chứng.
+  * Đền bù: Nếu hàng hóa bị hư hỏng trong quá trình vận chuyển, hệ thống cần có chức năng quản lý đền bù. Người thuê có thể gửi yêu cầu đền bù qua hệ thống và cung cấp bằng chứng video để được xem xét và xử lý theo quy định của cửa hàng.
