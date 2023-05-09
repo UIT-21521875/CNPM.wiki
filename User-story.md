@@ -29,6 +29,7 @@ Ngoài ra, cần có quy trình đặt trước đơn giản và thuận tiện 
 * Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
 * Thống kê số lượng đĩa game
 * Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
+
 * Nhân viên cửa hàng được phân quyền theo chức vụ
 * Lương nhân viên được tính theo giờ hoặc full time và theo chức vụ
 * Thưởng phạt của nhân viên dựa theo cảm tính của chủ
