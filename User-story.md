@@ -1,4 +1,7 @@
+
+
 * Người thuê gửi yêu cầu đăng ký thuê - giữ videogames trong vòng 12h cho việc đặt trước
+
 * Người thuê cần cung cấp số CMND/CCCD để tránh trường hợp mất đĩa game
 * Người thuê cần đặt cọc tiền thuê theo giá thuê  thuê theo ngày ( giá tùy theo bộ - tình trạng,..)
 * Nếu thuê nhiều hơn 3 ngày thì có giá ưu đãi hơn
