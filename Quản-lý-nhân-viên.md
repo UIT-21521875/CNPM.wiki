@@ -1,5 +1,5 @@
 ## Đặc tả các tính năng trong quản lý nhân viên
-|Tên chức năng | Giới tính|
+|Tên chức năng |          |
 |--------------|----------|
 |Người dùng|         |
 |Mô tả|              |
