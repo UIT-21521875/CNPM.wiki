@@ -1,4 +1,12 @@
 ## Đặc tả các tính năng trong quản lý đặt hàng và giao hàng
+|Tên chức năng |          |
+|--------------|----------|
+|Người dùng|         |
+|Mô tả|              |
+|Điều kiện|          |
+|Kết quả|            |
+|Dòng sự kiện chính|        |
+|Dòng sự kiện phụ|          |
 * Đồng bộ đơn đặt trước sản phẩm từ website
 * Tự động tính phí vận chuyển(nếu sử dụng dịch vụ giao hàng tận nơi)
 * Không làm xót đơn đặt trước sản phẩm
