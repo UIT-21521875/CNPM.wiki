@@ -2,8 +2,7 @@
 |--------------|----------|
 |Người dùng| Chủ của hàng, nvql |
 |Mô tả|              |
-|Điều kiện|Thiết bị phải có kết nối Internet|
-           |Ứng dụng kết nối thành công với cơ sở dữ liệu|
+|Điều kiện|Thiết bị phải có kết nối Internet Ứng dụng kết nối thành công với cơ sở dữ liệu|
 |Kết quả|Hệ thống thông báo đã thêm thông tin của khách hàng nếu thành công|
          |Hệ thống thông báo lỗi nếu thêm mới thất bại     |
 |Dòng sự kiện chính|1. Yêu cầu chủ/nvql cửa hàng đăng nhập vào hệ thống|
