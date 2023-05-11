@@ -6,11 +6,11 @@ Người dùng
 Mô tả       
        
 Điều kiện: 
-           1. Thiết bị phải có kết nối Internet 
-           2. Ứng dụng kết nối thành công với cơ sở dữ liệu
+           *Thiết bị phải có kết nối Internet 
+           *Ứng dụng kết nối thành công với cơ sở dữ liệu
 Kết quả 
-          1.Hệ thống thông báo đã thêm thông tin khách  nếu thành công
-          2.Hệ thống hiển thị thông báo về lỗi gặp phải nếu thêm mới thất bại.
+           *Hệ thống thông báo đã thêm thông tin khách  nếu thành công
+           *Hệ thống hiển thị thông báo về lỗi gặp phải nếu thêm mới thất bại.
    
 Dòng sự kiện chính   
  1. Yêu cầu chủ cửa hàng kho đăng nhập vào hệ thống.
