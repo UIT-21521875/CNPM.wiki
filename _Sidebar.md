@@ -12,7 +12,7 @@
   * [Quản lý đặt hàng và giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-%C4%91%E1%BA%B7t-h%C3%A0ng-v%C3%A0-giao-h%C3%A0ng)
   * Quản lý khách hàng
      - [Xem thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-kh%C3%A1ch-h%C3%A0ng)
-     - [Sửa thông tin khách hàng]
+     - [Sửa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ACA-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Thêm thông tin khách hàng]
      - [Xóa thông tin khách hàng]
   * Quản lý sản phẩm
