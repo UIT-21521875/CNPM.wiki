@@ -10,7 +10,11 @@
 * [Chương IV: Đặc tả Use case](https://github.com/UIT-21521875/CNPM/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-Use-case)
   * [Quản lý nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-nh%C3%A2n-vi%C3%AAn)
   * [Quản lý đặt hàng và giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-%C4%91%E1%BA%B7t-h%C3%A0ng-v%C3%A0-giao-h%C3%A0ng)
-  * [Quản lý khách hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-kh%C3%A1ch-h%C3%A0ng)
+  * Quản lý khách hàng
+     - [Xem thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-kh%C3%A1ch-h%C3%A0ng)
+     - [Sửa thông tin khách hàng]
+     - [Thêm thông tin khách hàng]
+     - [Xóa thông tin khách hàng]
   * Quản lý sản phẩm
   * Quản lý kho
   * Quản lý hóa đơn bán hàng
