@@ -14,7 +14,7 @@
      - [Xem thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Sửa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ACA-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Thêm thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/TH%C3%8AM-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
-     - [Xóa thông tin khách hàng]
+     - [Xóa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%93A-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
   * Quản lý sản phẩm
   * Quản lý kho
   * Quản lý hóa đơn bán hàng
