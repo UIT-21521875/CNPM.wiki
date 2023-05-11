@@ -1,0 +1,23 @@
+Tên chức năng: 
+           Xem thông tin khách hàng 
+
+Người dùng 
+           Chủ của hàng, nhân viên quản lí
+Mô tả       
+       
+Điều kiện: 
+           1. Thiết bị phải có kết nối Internet 
+           2. Ứng dụng kết nối thành công với cơ sở dữ liệu
+Kết quả 
+          1. Hệ thống hiển thị thông tin của khách hàng nếu thành công
+          2. Hệ thống thông báo lỗi nếu thất bại   
+Dòng sự kiện chính   
+           1. Yêu cầu chủ, quản lí cửa hàng đăng nhập vào hệ thống
+               - Nhập thng tin: Yêu cầu chủ của hàng nhập thông tin chi tiết của khách hàng (họ tên, số điện thoại, email, địa chỉ,...) 
+               - Xử lý:
+                    +Hệ thống tiến hành kiểm tra các điều kiện và nhập liệu
+                    +Lấy thông tin của khách hàng từ cơ sở dữ liệu 
+           2. Hệ thống thông báo
+           3. Xuất thông tin khách hàng  
+Dòng sự kiện phụ
+ Nếu thông tin khách hàng không được tìm thấy thì yêu cầu chủ, nhân viên quản lí cửa hàng nhập lại các thông tin hợp lệ          
