@@ -7,6 +7,25 @@ Trong thời đại hiện nay, với sự phát triển của công nghệ và 
 * Bộ phận kế toán: Phụ trách quản lý thu-chi của cửa hàng, bao gồm thống kê doanh thu, doanh số, kiểm kê số liệu tài chính thu nhận từ các bộ phận khác.
 Tuy nhiên, đối với hệ thống nhân sự này, quy trình vận hành sẽ khá rườm rà vì phải trải qua nhiều bộ phận và hầu hết sẽ thực hiện thủ công. Ngoài ra, chính vì cơ cấu có phần rườm rà nên chi phí nhân sự sẽ khá tốn kém, đồng thời, việc quản trị nhân sự cũng sẽ ít nhiều gặp vấn đề
 ### 2. Khảo sát các phần mềm cùng chủ đề hiện có
+| Tính năng | RentMaster | EasyRentPro | RentalMan |
+| --------- | ---------- | ----------- | --------- |
+| Quản lý đơn hàng | Có | Có | Có |
+| Quản lý kho hàng | Có | Có | Có |
+| Quản lý khách hàng | Có | Có | Có |
+| Lên lịch đặt hàng | Có | Có | Có |
+| Giao diện thân thiện | Có | Có | Có |
+| Đặt hàng trực tuyến | Có | Có | Có |
+| Theo dõi tình trạng đơn hàng | Có | Có | Có |
+| Thống kê báo cáo | Có | Có | Có |
+| Quản lý thanh toán | Có | Có | Có |
+| Quản lý tài khoản khách hàng | Không | Không | Có |
+| Đánh giá và nhận xét sản phẩm | Không | Có | Không |
+| Dịch vụ streaming game | Không | Không | Không |
+| Phân quyền người dùng | Có | Có | Có |
+| Tích hợp hệ thống thanh toán trực tuyến | Không | Không | Có |
+| Quản lý địa chỉ giao hàng | Không | Không | Có |
+| Gợi ý sản phẩm dựa trên sở thích cá nhân | Không | Không | Có |
+
 ### 3. Đề xuất tính năng
 Dựa trên phân tích thực trạng và so sánh với các phần mềm đã có mặt trên thị trường, chúng tôi đề xuất hệ thống vai trò đi kèm với các nhiệm vụ chính như sau:
 * Chủ cửa hàng: Quản trị nhân sự, tạo các chương trình khuyến mãi, có thể thực hiện mọi chức năng mà nhân viên có.
