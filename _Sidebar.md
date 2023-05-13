@@ -17,7 +17,7 @@
      - [Xóa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%93A-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
   * [Quản lý sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%AD-s%E1%BA%A3n-ph%E1%BA%A9m)
   * [Quản lý kho](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%AD-kho)
-  * Quản lý hóa đơn bán hàng
+  * [Quản lý hóa đơn bán hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng)
   * Quản lý hóa đơn nhập hàng
   * Quản lý dịch vụ chăm sóc khách hàng
   * Quản lý báo cái thu chi, lợi nhuận
