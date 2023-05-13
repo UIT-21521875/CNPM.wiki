@@ -20,6 +20,7 @@
      - [Thêm thông tin sản phẩm mới]()
      - [Chỉnh sửa thông tin sản phẩm]()
      - [Thay đổi thông tin lợi nhuận sản phẩm]()
+     - [Xóa thông tin sản phẩm]()
   * [Quản lý kho](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%AD-kho)
   * [Quản lý hóa đơn bán hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng)
   * [Quản lý hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-nh%E1%BA%ADp-h%C3%A0ng)
