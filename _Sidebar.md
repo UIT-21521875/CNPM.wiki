@@ -21,12 +21,13 @@
      - [Chỉnh sửa thông tin sản phẩm]()
      - [Thay đổi thông tin lợi nhuận sản phẩm]()
      - [Xóa thông tin sản phẩm]()
-  * [Quản lý kho]
-     - Quản lí nhập hàng
-        [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) Enter
-        [Xem hóa đơn nhập hàng]() Enter
-        [Chỉnh sửa hóa đơn nhập hàng]() Enter
-     - Quản lí bán hàng
+  * Quản lý kho
+     - [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
+     - [Xem hóa đơn nhập hàng]() 
+     - [Chỉnh sửa hóa đơn nhập hàng]() 
+     - [Lập hóa đơn bán hàng]()
+     - [Xem hóa đơn bán hàng]()
+     - [Chỉnh sửa hóa đơn bán hàng]()
   * [Quản lý hóa đơn bán hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng)
   * [Quản lý hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-nh%E1%BA%ADp-h%C3%A0ng)
   * [Quản lý dịch vụ chăm sóc khách hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-d%E1%BB%8Bch-v%E1%BB%A5-ch%C4%83m-s%C3%B3c-kh%C3%A1ch-h%C3%A0ng)
