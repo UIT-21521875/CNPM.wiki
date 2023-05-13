@@ -1,1 +1,8 @@
-a
+|Tên chức năng |Xóa thông tin đơn giao hàng          |
+|--------------|----------|
+|Người dùng|Nhân viên         |
+|Mô tả|Use case bắt đầu khi nhân viên muốn xóa thông tin đơn giao hàng của khách hàng.             |
+|Điều kiện| Thiết bị sử dụng phải có kết nối Internet.<br>Ứng dụng phải kết nối thành công với cơ sở dữ liệu.<br>Hệ thống hiển thị thông tin đơn giao hàng         |
+|Kết quả|Hệ thống thông báo đã xóa thông tin đơn hàng nếu thành công<br>Hệ thống hiển thị thông báo về lỗi gặp phải nếu xóa thất bại.             |
+|Dòng sự kiện chính|1. Yêu cầu nhân viên kho đăng nhập vào hệ thống.<br>2. Hệ thống hiển thị danh sách các đơn giao hàng của khách hàng và cho phép nhân viên chọn đơn giao hàng cần xóa.<br>3. Xử lý:<br>- Hệ thống tiến hành kiểm tra các điều kiện và nhập liệu<br>- Lưu thông tin đơn giao hàng xuống cơ sở dữ liệu.<br>4. Hệ thống thông báo thành công và hiển thị thông tin đơn giao hàng đã được chỉnh sửa.       |
+|Dòng sự kiện phụ|1. Nếu thông tin đơn giao hàng không hợp lệ (ví dụ: trùng mã đơn hàng, thiếu thông tin bắt buộc, v.v.), hệ thống thông báo lỗi và yêu cầu nhập lại thông tin đúng.<br>2. Nhân viên chăm sóc khách hàng cung cấp lại thông tin đúng và tiếp tục thực hiện dòng sự kiện chính để thêm thông tin đơn giao hàng.<br>3. Nếu nhân viên chăm sóc khách hàng không muốn tiếp tục thêm thông tin, họ có thể hủy bỏ hoặc thoát khỏi chức năng thêm thông tin đơn giao hàng.<br>4. Hệ thống không thực hiện thêm thông tin và trở về trạng thái trước khi yêu cầu thêm đơn giao hàng.    |
