@@ -23,7 +23,7 @@
      - [Xóa thông tin sản phẩm]()
   * Quản lý kho
      - [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
-     - [Xem hóa đơn nhập hàng]() 
+     - [Xem hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP) 
      - [Chỉnh sửa hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/CH%E1%BB%88NH-S%E1%BB%ACA-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
      - [Lập hóa đơn bán hàng]()
      - [Xem hóa đơn bán hàng]()
