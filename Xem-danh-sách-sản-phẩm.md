@@ -10,12 +10,10 @@
 * Xem danh sách sản phẩm
 * Thêm thông tin sản phẩm mới
 * Chỉnh sửa thông tin sản phẩm
-* Chấm công cho nhân viên
+* Xóa thông tin sản phẩm
 * Cập nhật tình trạng sản phẩm (Busy, Available)
-* Tính lương nhân viên theo tháng
-* Mã nhân viên
-* Mã chức vụ
-* Họ Tên
-* Số giờ làm trong tháng
-* Chế độ thưởng/phạt
-* Tiền lương
+* Tính doanh số sản phẩm theo tháng
+* Mã sản phẩm
+* Mã thể loại
+* Tên sản phẩm 
+* Số ngày được thuê trong tháng
