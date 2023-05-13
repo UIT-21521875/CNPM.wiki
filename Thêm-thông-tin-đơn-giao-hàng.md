@@ -1,1 +1,8 @@
-a
+|Tên chức năng | Thêm thông tin đơn giao hàng          |
+|--------------|----------|
+|Người dùng|Nhân viên         |
+|Mô tả|Use case bắt đầu khi nhân viên muốn thêm thông tin đơn giao hàng của khách hàng.             |
+|Điều kiện| Thiết bị sử dụng phải có kết nối Internet.<br>Ứng dụng phải kết nối thành công với cơ sở dữ liệu.<br>Hệ thống hiển thị thông tin giao hàng         |
+|Kết quả|Hệ thống mở màn hình thông tin giao hàng đã thêm mới.<br>Hệ thống thông báo lỗi khi thêm thất bại              |
+|Dòng sự kiện chính|1. Nhân viên truy cập vào chức năng "Quản lý giao hàng" trong hệ thống.<br>2. Nhân viên nhập vào mã đơn giao hàng cần chỉnh sửa và yêu cầu cung cấp thông tin mới.<br>2. Nhân viên chăm sóc khách hàng nhập vào mã đơn giao hàng cần chỉnh sửa và yêu cầu cung cấp thông tin mới.<br>4. Xử lý:<br> - Hệ thống tiến hành kiểm tra<br>- Hệ thống lưu thông tin chỉnh sửa xuống cơ sở dữ liệu.<br>5. Hệ thống thông báo thành công và hiển thị thông tin đơn giao hàng đã được chỉnh sửa.       |
+|Dòng sự kiện phụ|1. Nếu mã đơn giao hàng không hợp lệ (không tồn tại trong cơ sở dữ liệu, mã không chính xác, v.v.), hệ thống thông báo lỗi và yêu cầu nhập lại mã đơn giao hàng hợp lệ.<br>2. Nhân viên chăm sóc khách hàng cung cấp lại mã đơn giao hàng chính xác và tiếp tục thực hiện dòng sự kiện chính để chỉnh sửa thông tin đơn giao hàng.<br>3. Nếu nhân viên chăm sóc khách hàng không muốn tiếp tục chỉnh sửa, họ có thể hủy bỏ hoặc thoát khỏi chức năng chỉnh sửa thông tin đơn giao hàng.<br>4. Hệ thống không thực hiện chỉnh sửa và trở về trạng thái trước khi yêu cầu chỉnh sửa đơn giao hàng.    |
