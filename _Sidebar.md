@@ -8,8 +8,16 @@
 * [Chương II: Kế hoạch thực hiện](https://github.com/UIT-21521875/CNPM/wiki/K%E1%BA%BF-ho%E1%BA%A1ch-th%E1%BB%B1c-hi%E1%BB%87n)
 * [Chương III: Xác định và mô hình hóa các yêu cầu phần mềm](https://github.com/UIT-21521875/CNPM/wiki/X%C3%A1c-%C4%91%E1%BB%8Bnh-v%C3%A0-m%C3%B4-h%C3%ACnh-h%C3%B3a-c%C3%A1c-y%C3%AAu-c%E1%BA%A7u-ph%E1%BA%A7n-m%E1%BB%81m)
 * [Chương IV: Đặc tả Use case](https://github.com/UIT-21521875/CNPM/wiki/%C4%90%E1%BA%B7c-t%E1%BA%A3-Use-case)
-  * [Quản lý nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-nh%C3%A2n-vi%C3%AAn)
-  * [Quản lý đặt hàng và giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-%C4%91%E1%BA%B7t-h%C3%A0ng-v%C3%A0-giao-h%C3%A0ng)
+  * Quản lý nhân viên
+     - [Xem danh sách nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-nh%C3%A2n-vi%C3%AAn)
+     - [Sửa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
+     - [Thêm thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
+     - [Xóa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn) 
+  * Quản lý đơn giao hàng
+     - [Xem danh sách đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-%C4%91%C6%A1n-giao-h%C3%A0ng)
+     - [Sửa thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng)
+     - [Thêm thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng)
+     - [Xóa thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng) 
   * Quản lý khách hàng
      - [Xem thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Sửa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ACA-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
