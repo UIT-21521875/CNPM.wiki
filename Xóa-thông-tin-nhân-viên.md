@@ -1,8 +1,8 @@
-|Tên chức năng | Chỉnh sửa thông tin nhân viên         |
+|Tên chức năng | Xóa thông tin nhân viên         |
 |--------------|----------|
 |Người dùng| Chủ cửa hàng        |
-|Mô tả| Use case bắt đầu khi chủ cửa hàng muốn thêm nhân viên mới.             |
+|Mô tả| Use case bắt đầu khi chủ cửa hàng muốn xóa thông tin nhân viên              |
 |Điều kiện| Thiết bị sử dụng phải có kết nối Internet.<br>Ứng dụng phải kết nối thành công với cơ sở dữ liệu.        |
-|Kết quả| Hệ thống thông báo đã thêm thông tin nhân viên nếu thành công<br>Hệ thống hiển thị thông báo về lỗi gặp phải nếu thêm mới thất bại.        |
-|Dòng sự kiện chính| 1. Yêu cầu chủ cửa hàng kho đăng nhập vào hệ thống.<br>2. Nhập hàng: Yêu cầu chủ cửa hàng nhập thông tin chi tiết của nhân viên (họ và tên, số điện thoại, email, địa chỉ,..) và phân chức vụ cho nhân viên<br>3. Xử lý:<br>- Hệ thống tiến hành kiểm tra các điều kiện và nhập liệu<br>- Lưu thông tin nhân viên xuống cơ sở dữ liệu.<br>- Tạo tài khoản mới có quyền ứng với chức vụ của nhân viên<br>4. Hệ thống thông báo.<br>5. Xuất thông tin nhân viên vừa thêm.       |
-|Dòng sự kiện phụ| 1. Nếu thông tin nhân viên không hợp lệ thì yêu cầu chủ của hàng nhập lại các thông tin hợp lệ.         |
+|Kết quả| Hệ thống thông báo đã xóa thông tin nhân viên nếu thành công<br>Hệ thống hiển thị thông báo về lỗi gặp phải nếu xóa thất bại.        |
+|Dòng sự kiện chính| 1. Yêu cầu chủ cửa hàng đăng nhập vào hệ thống.<br>2. Chọn chức năng Xóa nhân viên.<br>3. Chủ cửa hàng nhập thông tin về nhân viên cần xóa (tên, mã nhân viên, số điện thoại, v.v.).<br>4. Xử lý:<br>- Hệ thống kiểm tra tính hợp lệ của thông tin nhân viên cần xóa.<br>- Hệ thống xác nhận xóa nhân viên khỏi cơ sở dữ liệu.<br>- Hệ thống ghi lại thông tin về việc xóa nhân viên.<br>5. Hệ thống thông báo kết quả xóa nhân viên.<br>6. Xuất thông tin về nhân viên đã bị xóa.      |
+|Dòng sự kiện phụ| 1. Nếu thông tin nhân viên cần xóa không hợp lệ (không tìm thấy trong cơ sở dữ liệu, thông tin không chính xác, v.v.), hệ thống thông báo lỗi và yêu cầu chủ cửa hàng nhập lại thông tin hợp lệ.<br>2. Chủ cửa hàng cung cấp thông tin chính xác về nhân viên cần xóa và tiếp tục thực hiện dòng sự kiện chính để xóa nhân viên.<br>3. Nếu chủ cửa hàng không muốn tiếp tục xóa nhân viên, họ có thể hủy bỏ hoặc thoát khỏi chức năng xóa nhân viên.<br>4. Hệ thống không thực hiện xóa nhân viên và trở về trạng thái trước khi chủ cửa hàng yêu cầu xóa nhân viên.        |
