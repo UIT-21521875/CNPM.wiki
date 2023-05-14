@@ -25,7 +25,7 @@
      - [Xóa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%93A-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
   * Quản lý sản phẩm
      - [Xem danh sách sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-s%E1%BA%A3n-ph%E1%BA%A9m)
-     - [Thêm thông tin sản phẩm mới]()
+     - [Thêm thông tin sản phẩm mới](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m-m%E1%BB%9Bi)
      - [Chỉnh sửa thông tin sản phẩm]()
      - [Thay đổi thông tin lợi nhuận sản phẩm]()
      - [Xóa thông tin sản phẩm]()
