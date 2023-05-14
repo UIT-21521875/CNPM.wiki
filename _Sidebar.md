@@ -27,7 +27,7 @@
      - [Xem danh sách sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-s%E1%BA%A3n-ph%E1%BA%A9m)
      - [Thêm thông tin sản phẩm mới](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m-m%E1%BB%9Bi)
      - [Chỉnh sửa thông tin sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m)
-     - [Xóa thông tin sản phẩm]()
+     - [Xóa thông tin sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-t%C3%ADn-s%E1%BA%A3n-ph%E1%BA%A9m)
   * Quản lý kho
      - [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
      - [Xem hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP) 
