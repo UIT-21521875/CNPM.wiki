@@ -1,8 +1,9 @@
 |Tên chức năng |Xem danh sách hóa đơn bán hàng|
 |--------------|----------|
 |Người dùng|Nhân viên quản lý bán hàng|
-|Mô tả|Use case bắt đầu khi nhân viên quản lý bán hàng bán được sản phẩm.|
+|Mô tả|Use case bắt đầu khi nhân viên quản lý bán hàng xem danh sách hóa đơn bán hàng.|
 |Điều kiện|- Thiết bị sử dụng phải có kết nối Internet.<br>- Ứng dụng phải kết nối thành công với cơ sở dữ liệu|
-|Kết quả|Hệ thống hiển thị thông tin các phiếu hóa đơn|
-|Dòng sự kiện chính|1. Yêu cầu nhân viên quản lý bán hàng đăng nhập vào hệ thống.<br>2. Nhân viên nhập các thông tin:<br>&nbsp;   - Mã sản phẩm: đã tồn tại trên hệ thống.<br>&nbsp;   - Mã khách hàng: để trống hoặc đã tồn tại trên hệ thống <br>4. Thanh toán<br>5. Xử lý:<br>&nbsp;   - Tạo phiếu hóa đơn<br>&nbsp;   - Lưu phiếu hóa đơn vào cơ sở dữ liệu.<br>6. Hiển thị thông tin phiếu hóa đơn<br>7. Xuất phiếu hóa đơn về email của khách hàng<br>     |
-|Dòng sự kiện phụ|1. Xuất phiếu hóa đơn nếu khách hàng yêu cầu<br>2. Nếu mã sản phẩm không tồn tại thì thông báo.<br>3. Nếu mã khách hàng chưa tồn tại trên hệ thống thì chuyển sang chức năng thêm khách hàng mới và quay lại chức năng lập hóa đơn|
+|Kết quả|Hệ thống hiển thị danh sách các hóa đơn|
+|Dòng sự kiện chính|1. Yêu cầu nhân viên quản lý bán hàng đăng nhập vào hệ thống.<br>2. Nhân viên nhập các thông tin tra cứu: mã hóa đơn, mã khách hàng, ngày lập hóa đơn, mã nhân viên lập hóa đơn<br>3. Kiểm tra: <br>&nbsp;   - Mã hóa đơn đã hợp lệ chưa <br>&nbsp;   - Nhân viên lập hóa đơn đó có tồn tại trong hệ thống chưa<br>4. Xử lý: Hệ thống lấy danh sách hóa đơn từ cơ sở dữ liệu và tiến hành so sánh với các tiêu chuẩn tra cứu.<br>5. Hệ thống hiển thị danh sách kết quả tra cứu<br>6. Lựa chọn mở rộng<br>&nbsp;   - Chọn một hóa đơn để xem chi tiết nhập hàng.<br>&nbsp;   -Chọn một hàng để chỉnh sửa thông tin hóa đơn.    |
+|Dòng sự kiện phụ|1. Yêu cầu nhân viên nhập lại những thông tin chưa hợp lệ với tiêu chuẩn tra cứu nếu tiêu chuẩn tra cứu chưa hợp lệ.<br>Xem chi tiết thông tin sản phẩm: Hóa đơn > Chi tiết hóa đơn > Chi tiết thông tin sản phẩm 
+  |
