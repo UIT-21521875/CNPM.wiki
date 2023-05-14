@@ -1,4 +1,4 @@
-|Tên chức năng |Xem hóa đơn nhập hàng|
+|Tên chức năng |Lập hóa đơn bán hàng mới|
 |--------------|----------|
 |Người dùng|Nhân viên quản lý bán hàng|
 |Mô tả|Use case bắt đầu khi nhân viên quản lý bán hàng bán được sản phẩm.|
