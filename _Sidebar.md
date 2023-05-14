@@ -34,7 +34,7 @@
      - [Chỉnh sửa hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/CH%E1%BB%88NH-S%E1%BB%ACA-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
   * Quản lý hóa đơn bán hàng
      - [Lập hóa đơn bán hàng mới](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ADp-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng-m%E1%BB%9Bi)
-     - [Xem danh sách hóa đơn bán hàng]()
+     - [Xem danh sách hóa đơn bán hàng](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng)
   * [Quản lý hóa đơn nhập hàng]()
   * [Quản lý dịch vụ chăm sóc khách hàng]()
   * [Quản lý báo cái thu chi, lợi nhuận]()
