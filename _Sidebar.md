@@ -39,7 +39,7 @@
 * Chương V: Thiết kế giao diện và xử lý
   * [Màn hình đăng nhập](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-%C4%91%C4%83ng-nh%E1%BA%ADp)
   * Màn hình quản lý nhân sự
-     - [Màn hình danh sách nhân sự](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-danh-s%C3%A1ch-nh%C3%A2n-vi%C3%AAn)
+     - [Màn hình danh sách nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-danh-s%C3%A1ch-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình thêm thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-th%C3%AAm-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình chỉnh sửa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình xem thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-xem-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
