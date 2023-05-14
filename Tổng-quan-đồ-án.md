@@ -27,8 +27,7 @@ Tuy nhiên, đối với hệ thống nhân sự này, quy trình vận hành s�
 | Gợi ý sản phẩm dựa trên sở thích cá nhân | Không | Không | Có |
 
 * RentMaster: RentMaster là một phần mềm quản lý cho thuê game dễ sử dụng. Nó cung cấp tính năng quản lý đơn hàng, quản lý kho hàng, quản lý khách hàng, lên lịch đặt hàng, giao diện thân thiện, đặt hàng trực tuyến, theo dõi tình trạng đơn hàng, thống kê báo cáo và quản lý thanh toán.
-* EasyRentPro: EasyRentPro là một phần mềm quản lý cho thuê đa năng, bao gồm cả dịch vụ cho thuê game. Nó cung cấp tính năng quản lý đơn hàng, quản lý kho hàng, quản lý khách hàng, lên lịch đặt hàng, giao diện thân thiện, đặt hàng trực tuyến, theo dõi tình trạng đơn hàng, thống kê báo cáo và quản lý thanh
-* toán.
+* EasyRentPro: EasyRentPro là một phần mềm quản lý cho thuê đa năng, bao gồm cả dịch vụ cho thuê game. Nó cung cấp tính năng quản lý đơn hàng, quản lý kho hàng, quản lý khách hàng, lên lịch đặt hàng, giao diện thân thiện, đặt hàng trực tuyến, theo dõi tình trạng đơn hàng, thống kê báo cáo và quản lý thanh toán.
 * RentalMan: RentalMan là một phần mềm quản lý cho thuê game chuyên nghiệp. Nó cung cấp tính năng quản lý đơn hàng, quản lý kho hàng, quản lý khách hàng, lên lịch đặt hàng, giao diện thân thiện, đặt hàng trực tuyến, theo dõi tình trạng đơn hàng, thống kê báo cáo và quản lý thanh toán. Ngoài ra, nó cũng hỗ trợ tích hợp hệ thống thanh toán trực tuyến và quản lý tài khoản khách hàng.
 ### 3. Đề xuất tính năng
 Dựa trên phân tích thực trạng và so sánh với các phần mềm đã có mặt trên thị trường, chúng tôi đề xuất hệ thống vai trò đi kèm với các nhiệm vụ chính như sau:
