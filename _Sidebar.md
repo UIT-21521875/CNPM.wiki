@@ -32,7 +32,9 @@
      - [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
      - [Xem hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP) 
      - [Chỉnh sửa hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/CH%E1%BB%88NH-S%E1%BB%ACA-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
-  * [Quản lý hóa đơn bán hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng)
+  * Quản lý hóa đơn bán hàng
+     - [Lập hóa đơn bán hàng mới](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ADp-h%C3%B3a-%C4%91%C6%A1n-b%C3%A1n-h%C3%A0ng-m%E1%BB%9Bi)
+     - [Xem danh sách hóa đơn bán hàng]()
   * [Quản lý hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-h%C3%B3a-%C4%91%C6%A1n-nh%E1%BA%ADp-h%C3%A0ng)
   * [Quản lý dịch vụ chăm sóc khách hàng](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-d%E1%BB%8Bch-v%E1%BB%A5-ch%C4%83m-s%C3%B3c-kh%C3%A1ch-h%C3%A0ng)
   * [Quản lý báo cái thu chi, lợi nhuận](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-b%C3%A1o-c%C3%A1i-thu-chi,-l%E1%BB%A3i-nhu%E1%BA%ADn)
