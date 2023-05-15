@@ -43,7 +43,7 @@
      - [Sửa chương trình khuyến mãi](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-ch%C6%B0%C6%A1ng-tr%C3%ACnh-khuy%E1%BA%BFn-m%C3%A3i)
   * Quản lí chương trình tích điểm
      - [Xem tiến độ tích điểm](https://github.com/UIT-21521875/CNPM/wiki/Xem-ti%E1%BA%BFn-%C4%91%E1%BB%99-t%C3%ADch-%C4%91i%E1%BB%83m)
-     - [Yêu cầu sử dụng điểm]() 
+     - [Yêu cầu sử dụng điểm](https://github.com/UIT-21521875/CNPM/wiki/Quy-%C4%91%E1%BB%95i-%C4%91i%E1%BB%83m) 
 * Chương V: Thiết kế giao diện và xử lý
   * [Màn hình đăng nhập](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-%C4%91%C4%83ng-nh%E1%BA%ADp)
   * Màn hình quản lý nhân sự
