@@ -18,6 +18,7 @@
 # Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
 * Với mỗi tài khoản sẽ được lưu số điểm tích được với mỗi ngày thuê tích thêm 1 điểm, đổi 10 điểm lấy thêm 1 ngày thuê. 
 # Cửa hàng dùng máy tính quản lý 
+* Cần phải đăng nhập để sử dụng
 * Tạo CSDL
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
