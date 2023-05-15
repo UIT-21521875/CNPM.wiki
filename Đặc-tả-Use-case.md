@@ -1,1 +1,1 @@
-![](https://github.com/UIT-21521875/CNPM/blob/master/Screenshot%202023-05-15%20125653.png)
+![](https://github.com/UIT-21521875/CNPM/blob/master/s%C6%A1%20%C4%91%E1%BB%93%20use%20case.png)
