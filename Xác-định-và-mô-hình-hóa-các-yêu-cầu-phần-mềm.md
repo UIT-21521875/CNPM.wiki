@@ -3,35 +3,35 @@
 
    1.1 Yêu cầu nghiệp vụ
 
-| STT | Yêu cầu nghiệp vụ | Biểu mẫu |
-| --- | --- | --- |
-| 1 | Đăng nhập vào hệ thống | BM01 |
-| 2 | Xem thông tin chi tiết về một sản phẩm đĩa game | BM02 |
-| 3 | Thêm thông tin mới về một sản phẩm đĩa game thủ công | BM03 |
-| 4 | Xem danh sách hóa đơn bán hàng | BM04 |
-| 5 | Xem chi tiết thông tin về một hóa đơn bán hàng | BM05 |
-| 6 | Xem danh sách hóa đơn nhập hàng | BM06 |
-| 7 | Xem chi tiết thông tin về một hóa đơn nhập hàng | BM07 |
-| 8 | Lập hóa đơn nhập hàng | BM08 |
-| 9 | Lập hóa đơn bán hàng | BM09 |
-| 10 | Xem báo cáo thống kê doanh số | BM10 |
-| 11 | Xem danh sách khách hàng | BM11 |
-| 12 | Xem chi tiết thông tin về một khách hàng | BM12 |
-| 13 | Nhập thông tin mới về một khách hàng | BM13 |
-| 14 | Xem danh sách phiếu gửi bảo hành | BM14 |
-| 15 | Xem chi tiết thông tin về một phiếu gửi bảo hành | BM15 |
-| 16 | Lập phiếu gửi bảo hành mới | BM16 |
-| 17 | Tạo tài khoản cho người dùng | BM17 |
-| 18 | Xem danh sách nhân viên | BM18 |
-| 19 | Xem chi tiết thông tin về một nhân viên | BM19 |
-| 20 | Thêm thông tin mới về một nhân viên | BM20 |
-| 21 | Xem danh sách đĩa game cho thuê | BM21 |
-| 22 | Xem chi tiết thông tin về một đĩa game cho thuê | BM22 |
-| 23 | Thêm thông tin mới về một đĩa game cho thuê | BM23 |
-| 24 | Thuê một đĩa game | BM24 |
-| 25 | Trả lại một đĩa game đã thuê | BM25 |
-| 26 | Xem danh sách đĩa game đã thuê | BM26 |
-| 27 | Xem chi tiết thông tin về một đĩa game đã thuê | BM27 |
+| STT | Yêu cầu nghiệp vụ  |
+| --- | --- |
+| 1 | Đăng nhập vào hệ thống |
+| 2 | Xem thông tin chi tiết về một sản phẩm đĩa game  |
+| 3 | Thêm thông tin mới về một sản phẩm đĩa game thủ công |
+| 4 | Xem danh sách hóa đơn bán hàng  |
+| 5 | Xem chi tiết thông tin về một hóa đơn bán hàng  |
+| 6 | Xem danh sách hóa đơn nhập hàng  |
+| 7 | Xem chi tiết thông tin về một hóa đơn nhập hàng |
+| 8 | Lập hóa đơn nhập hàng |
+| 9 | Lập hóa đơn bán hàng  |
+| 10 | Xem báo cáo thống kê doanh số  |
+| 11 | Xem danh sách khách hàng  |
+| 12 | Xem chi tiết thông tin về một khách hàng  |
+| 13 | Nhập thông tin mới về một khách hàng  |
+| 14 | Xem danh sách phiếu gửi bảo hành  |
+| 15 | Xem chi tiết thông tin về một phiếu gửi bảo hành  |
+| 16 | Lập phiếu gửi bảo hành mới  |
+| 17 | Tạo tài khoản cho người dùng  |
+| 18 | Xem danh sách nhân viên  |
+| 19 | Xem chi tiết thông tin về một nhân viên  |
+| 20 | Thêm thông tin mới về một nhân viên  |
+| 21 | Xem danh sách đĩa game cho thuê  |
+| 22 | Xem chi tiết thông tin về một đĩa game cho thuê  |
+| 23 | Thêm thông tin mới về một đĩa game cho thuê  |
+| 24 | Thuê một đĩa game  |
+| 25 | Trả lại một đĩa game đã thuê  |
+| 26 | Xem danh sách đĩa game đã thuê  |
+| 27 | Xem chi tiết thông tin về một đĩa game đã thuê  |
    
    1.2 Yêu cầu tiến hóa
 | Yêu cầu | Tham số cần thay đổi | Ghi chú |
@@ -141,36 +141,3 @@ vai trò như sau:
 | Ẩn thông tin nhân viên đã nghỉ việc     |       🗸       |                   |         |                     |
 | Thay đổi chức vụ nhân viên               |       🗸       |                   |         |                     |
 | Chỉnh sửa thông tin nhân viên            |       🗸       |                   |         |                     |
-
-
-3. Biểu mẫu
-
-| Yêu cầu nghiệp vụ                                 | Biểu mẫu |
-| --------------------------------------------------- | -------- |
-| Đăng nhập vào hệ thống                             | BM01     |
-| Xem thông tin chi tiết về một sản phẩm đĩa game      | BM02     |
-| Thêm thông tin mới về một sản phẩm đĩa game thủ công | BM03     |
-| Xem danh sách hóa đơn bán hàng                      | BM04     |
-| Xem chi tiết thông tin về một hóa đơn bán hàng      | BM05     |
-| Xem danh sách hóa đơn nhập hàng                     | BM06     |
-| Xem chi tiết thông tin về một hóa đơn nhập hàng     | BM07     |
-| Lập hóa đơn nhập hàng                              | BM08     |
-| Lập hóa đơn bán hàng                               | BM09     |
-| Xem báo cáo thống kê doanh số                      | BM10     |
-| Xem danh sách khách hàng                           | BM11     |
-| Xem chi tiết thông tin về một khách hàng           | BM12     |
-| Nhập thông tin mới về một khách hàng               | BM13     |
-| Xem danh sách phiếu gửi bảo hành                   | BM14     |
-| Xem chi tiết thông tin về một phiếu gửi bảo hành   | BM15     |
-| Lập phiếu gửi bảo hành mới                         | BM16     |
-| Tạo tài khoản cho người dùng                       | BM17     |
-| Xem danh sách nhân viên                            | BM18     |
-| Xem chi tiết thông tin về một nhân viên            | BM19     |
-| Thêm thông tin mới về một nhân viên                | BM20     |
-| Xem danh sách đĩa game cho thuê                    | BM21     |
-| Xem chi tiết thông tin về một đĩa game cho thuê     | BM22     |
-| Thêm thông tin mới về một đĩa game cho thuê         | BM23     |
-| Thuê một đĩa game                                  | BM24     |
-| Trả lại một đĩa game đã thuê                       | BM25     |
-| Xem danh sách đĩa game đã thuê                     | BM26     |
-| Xem chi tiết thông tin về một đĩa game đã thuê     | BM27     |
