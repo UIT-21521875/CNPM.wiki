@@ -44,3 +44,10 @@
      - [Màn hình thêm thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-th%C3%AAm-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình chỉnh sửa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình xem thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-xem-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
+  *Màn hình thông tin sản phẩm
+     - [Thông tin cơ bản]()
+     - [Thông tin chi tiết]() 
+
+
+
+*Mô tả chức năng của web
