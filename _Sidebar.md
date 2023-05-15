@@ -50,4 +50,4 @@
 
 
 
-*Mô tả chức năng của web
+*[Mô tả chức năng của web](https://github.com/UIT-21521875/CNPM/wiki/M%C3%B4-t%E1%BA%A3-v%E1%BB%81-Website)
