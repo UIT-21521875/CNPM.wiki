@@ -43,7 +43,7 @@
      - [Sửa chương trình khuyến mãi](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-ch%C6%B0%C6%A1ng-tr%C3%ACnh-khuy%E1%BA%BFn-m%C3%A3i)
   * Quản lí chương trình tích điểm
      - Xem tiến độ tích điểm
-     - Tra cứu tiến độ tích điểm của khách 
+     - Yêu cầu sử dụng điểm 
 * Chương V: Thiết kế giao diện và xử lý
   * [Màn hình đăng nhập](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-%C4%91%C4%83ng-nh%E1%BA%ADp)
   * Màn hình quản lý nhân sự
