@@ -39,7 +39,8 @@
   * [Quản lý báo cáo thu chi, lợi nhuận](https://github.com/UIT-21521875/CNPM/wiki/Qu%E1%BA%A3n-l%C3%BD-b%C3%A1o-c%C3%A1o-thu-chi,-l%E1%BB%A3i-nhu%E1%BA%ADn)
   * Quản lí các chương trình khuyến mãi
      - [Xem chương trình khuyến mãi](https://github.com/UIT-21521875/CNPM/wiki/Xem-ch%C6%B0%C6%A1ng-tr%C3%ACnh-khuy%E1%BA%BFn-m%C3%A3i)
-     - Sửa chương trình khuyến mãi
+     - [Thêm chương trình khuyến mãi](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-ch%C6%B0%C6%A1ng-tr%C3%ACnh-khuy%E1%BA%BFn-m%C3%A3i)
+     - [Sửa chương trình khuyến mãi]
   * Quản lí chương trình tích điểm
      - Xem tiến độ tích điểm
      - Tra cứu tiến độ tích điểm của khách 
