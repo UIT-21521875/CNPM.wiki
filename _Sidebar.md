@@ -53,9 +53,9 @@
      - [Màn hình chỉnh sửa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Màn hình xem thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/M%C3%A0n-h%C3%ACnh-xem-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
   * Màn hình thông tin sản phẩm
-     - [Thông tin cơ bản](https://github.com/UIT-21521875/CNPM/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20th%C3%B4ng%20tin%20c%C6%A1%20b%E1%BA%A3n%20s%E1%BA%A3n%20ph%E1%BA%A9m.png)
-     - [Thông tin chi tiết](https://github.com/UIT-21521875/CNPM/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20th%C3%B4ng%20tin%20chi%20ti%E1%BA%BFt%20s%E1%BA%A3n%20ph%E1%BA%A9m.png) 
-     - [Màn hình xem danh sách sản phẩm](https://github.com/UIT-21521875/CNPM/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20danh%20s%C3%A1ch%20s%E1%BA%A3n%20ph%E1%BA%A9m.png)
+     - [Thông tin cơ bản](https://github.com/UIT-21521875/hello/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20th%C3%B4ng%20tin%20c%C6%A1%20b%E1%BA%A3n%20s%E1%BA%A3n%20ph%E1%BA%A9m%20(1).png)
+     - [Thông tin chi tiết](https://github.com/UIT-21521875/hello/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20th%C3%B4ng%20tin%20chi%20ti%E1%BA%BFt%20s%E1%BA%A3n%20ph%E1%BA%A9m%20(1).png) 
+     - [Màn hình xem danh sách sản phẩm](https://github.com/UIT-21521875/hello/blob/master/M%C3%A0n%20h%C3%ACnh%20xem%20danh%20s%C3%A1ch%20s%E1%BA%A3n%20ph%E1%BA%A9m%20(1).png)
 
 
 
