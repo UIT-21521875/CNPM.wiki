@@ -70,7 +70,50 @@
     * Giống như trang xem thông tin sản phẩm với 2 tab nhưng các thông tin trong đó có thể bấm vào và chỉnh sửa
     * Những thông tin như tên sản phẩm, thể loại, nền tảng và giá bán không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
     * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
-    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin sản phẩm   
+    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin sản phẩm  
+* Tính năng quản lý nhân viên
+  * Chỉ có chủ cửa hàng mới sử dụng được tính năng này
+  * Chủ cửa hàng có trang để xem danh sách nhân viên
+    * Chủ cửa hàng truy cập trang từ trang chủ của phần mềm quản lý
+    * Chủ cửa hàng có thể phóng to, thu nhỏ và đóng trang đó
+    * Có thanh tìm kiếm trong trang
+      * Tìm kiếm được quy định là theo mã nhân viên, họ tên nhân viên và số điện thoại
+      * Kết quả tìm kiếm sẽ hiển thị các kết quả trùng khớp nằm trong mã nhân viên, họ tên nhân viên và số điện thoại
+      * Người dùng có thể viết hoa hay viết thường đều có thể tìm kiếm 
+    * Có một danh sách hiển thị nhân viên 
+      * Cột mã nhân viên thể hiện mỗi nhân viên được phân biệt theo mã nhân viên 
+      * Cột họ và tên hiện họ và tên của nhân viên
+      * Cột số điện thoại để hiển thị số điện thoại liên lạc của nhân viên
+      * Cột chức thể hiện chức vụ mà nhân viên đang giữ
+      * Cột trạng thái gồm có hai trạng thái là còn làm và đã thôi việc
+      * Người dùng có thể lăn chuột lên xuống trong khu vực hiển thị danh sách nhân viên
+      * Lăn chỉ dừng lại khi hết nhân viên để hiển thị
+    * Có các nút thêm nhân viên, xóa nhân viên, xem thông tin
+      * Bấm vào nút thêm nhân viên sẽ chuyển đến trang có tính năng thêm nhân viên 
+      * Để sử dụng nút xóa nhân viên, trước tiên người dùng phải chọn nhân viên cần xóa nằm trong danh sách bên dưới sau đó bấm nút xóa nhân viên, hệ thống sẽ hiện ra nút thông báo xác nhận bạn muốn xóa hay không, có hai nút có và không, bấm vào nút có thì hệ thống sẽ tiến hành xóa nhân viên còn bấm vào nút không thì hệ thống sẽ hiển thị như lúc chưa bấm xóa
+      * Để sử dụng nút xem thông tin, trước tiên người dùng cần phải chọn nhân viên mình muốn xem chi tiết nằm trong danh sách bên dưới sau đó bấm nút xem thông tin thì hệ thống sẽ chuyển đến trang hiển thị thông tin chi tiết của nhân viên đó
+  * Người dùng có trang để xem thông tin nhân viên
+    * Trang này được truy cập bằng cách bấm nút xem nhân viên tại trang xem danh sách nhân viên
+    * Trang này thể hiện những thông tin như họ tên nhân viên, căn cước công dân, số điện thoại, email, ngày sinh, địa chỉ, chức vụ, tình trạng
+    * Trang có nút chỉnh sửa để chuyển đến trang chỉnh sửa các thông tin đó
+    * Người dùng có thể bấm nút đóng ở trên cùng để thoát khỏi trang xem thông tin nhân viên
+  * Người dùng có trang để thêm thông tin nhân viên
+    * Trang này được truy cập bằng cách bấm nút thêm nhân viên tại trang xem danh sách nhân viên
+    * Giống như trang xem thông tin nhân viên nhưng các thông tin trong đó bị để trống để người dùng điền thông tin vào đó
+    * Bắt buộc phải điền những hết những thông tin đó
+    * Các thông tin cần phải điền đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Nếu không điền các thông tin bắt buộc, hệ thống sẽ hiển thị thông báo rằng cần phải điền các thông tin này
+    * Chức vụ và tình trạng nhân viên được thiết kế thành nút khi người dùng trỏ vào sẽ hiển thị danh sách cho người dùng chọn, danh sách này có thể lăn trên dưới
+    * Ngày sinh có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành điền thông tin, hệ thống sẽ tự động thoát khỏi trang thêm thông tin nhân viên
+  * Người dùng có trang để chỉnh sửa thông tin nhân viên
+    * Trang này được truy cập bằng cách bấm nút chỉnh sửa tại trang xem thông tin nhân viên
+    * Giống như trang xem thông tin nhân viên nhưng các thông tin trong đó có thể bấm vào và chỉnh sửa
+    * Những thông tin như trong đó không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
+    * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Chức vụ và tình trạng nhân viên được thiết kế thành nút khi người dùng trỏ vào sẽ hiển thị danh sách cho người dùng chọn, danh sách này có thể lăn trên dưới
+    * Ngày sinh có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin nhân viên    
 * Tạo CSDL
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
