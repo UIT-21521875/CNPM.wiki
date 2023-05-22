@@ -27,6 +27,8 @@
     * Sau khi đăng nhập thành công, hệ thống sẽ chuyển đến trang chủ của phần mềm quản lý 
 * Tính năng quản lý sản phẩm
   * Người dùng có trang để xem danh sách các sản phẩm
+    * Người dùng truy cập trang này từ trang chủ quản lý
+    * Người dùng có thể phóng to, thu nhỏ và đóng trang đó
     * Có thanh tìm kiếm trong trang
       * Tìm kiếm được quy định là theo mã sản phẩm, tên của sản phẩm
       * Kết quả tìm kiếm sẽ hiển thị các kết quả trùng khớp nằm trong mã sản phẩm và tên sản phẩm 
@@ -47,7 +49,13 @@
       * Bấm vào nút thêm sản phẩm sẽ chuyển đến trang có tính năng thêm sản phẩm 
       * Để sử dụng nút xóa sản phẩm, trước tiên người dùng phải chọn sản phẩm cần xóa nằm trong danh sách bên dưới sau đó bấm nút xóa sản phẩm, hệ thống sẽ hiện ra nút thông báo xác nhận bạn muốn xóa hay không, có hai nút có và không, bấm vào nút có thì hệ thống sẽ tiến hành xóa sản phẩm còn bấm vào nút không thì hệ thống sẽ hiển thị như lúc chưa bấm xóa
       * Để sử dụng nút xem sản phẩm, trước tiên người dùng cần phải chọn sản phẩm mình muốn xem chi tiết nằm trong danh sách bên dưới sau đó bấm nút xem sản phẩm thì hệ thống sẽ chuyển đến trang hiển thị thông tin chi tiết của sản phẩm đó
-  *  
+  * Người dùng có trang để xem thông tin sản phẩm
+    * Trang này gồm có 2 tab là thông tin cơ bản và thông tin chi tiết
+    * Tab thông tin cơ bản thể hiện những thông tin như tên sản phẩm, thể loại, nhà phát hành, ngày phát hành, mô tả
+    * Tab thông tin chi tiết thể hiện những thông tin như điểm đánh giá, phiên bản, nền tảng, ngôn ngữ, độ tuổi khuyến nghị, kích thước, giá bán
+    * Mỗi tab đều có nút chỉnh sửa để chuyển đến trang chỉnh sửa các thông tin có trong tab đó
+    * Người dùng có thể bấm nút đóng ở trên cùng để thoát khỏi trang xem thông tin sản phẩm
+  *   
 * Tạo CSDL
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
