@@ -18,7 +18,35 @@
 # Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
 * Với mỗi tài khoản sẽ được lưu số điểm tích được với mỗi ngày thuê tích thêm 1 điểm, đổi 10 điểm lấy thêm 1 ngày thuê. 
 # Cửa hàng dùng máy tính quản lý 
-* Cần phải đăng nhập để sử dụng
+* Tính năng đăng nhập
+  * Cần phải đăng nhập hệ thống bằng một tài khoản cá nhân 
+    * Người dùng phải nhập đúng tên tài khoản và mật khẩu mới đăng nhập thành công
+    * Nếu tên tài khoản hoặc mật khẩu không đúng thì đăng nhập thất bại và hiển thị thông báo rằng đăng nhập thất bại
+    * Người dùng có thể dùng nút ghi nhớ tài khoản để lưu lại tài khoản đã đăng nhập
+    * Có nút đăng nhập để người dùng bấm vào khi đã ghi xong tên và mật khẩu của tài khoản
+    * Sau khi đăng nhập thành công, hệ thống sẽ chuyển đến trang chủ của phần mềm quản lý 
+* Tính năng quản lý sản phẩm
+  * Người dùng có trang để xem danh sách các sản phẩm
+    * Có thanh tìm kiếm trong trang
+      * Tìm kiếm được quy định là theo mã sản phẩm, tên của sản phẩm
+      * Kết quả tìm kiếm sẽ hiển thị các kết quả trùng khớp nằm trong mã sản phẩm và tên sản phẩm 
+      * Người dùng có thể viết hoa hay viết thường đều có thể tìm kiếm 
+    * Có một danh sách hiển thị sản phẩm 
+      * Cột mã sản phẩm thể hiện mỗi sản phẩm riêng biệt thì được đánh dấu theo mã sản phẩm để tránh bị trùng giữa các sản phẩm cùng tên
+      * Cột tên sản phẩm hiện tên của sản phẩm 
+      * Cột thể loại để hiển thị thể loại game của sản phẩm
+      * Cột giá thể hiện mức giá niêm yết của sản phẩm
+      * Cột trạng thái gồm có hai trạng thái là available và busy để hiển thị sản phẩm đã được cho thuê hay chưa
+      * Người dùng có thể lăn chuột lên xuống trong khu vực hiển thị danh sách sản phẩm
+      * Lăn chỉ dừng lại khi hết sản phẩm để hiển thị
+    * Có các nút để cho người dùng lựa chọn nôi dung của các cột thể loại, mức giá, cũng như tình trạng dể lọc danh sách sản phẩm
+      * Các nút đó khi đưa chuột lại gần sẽ hiển thị một danh sách nhỏ các nội dung của các cột để người dùng lựa chọn
+      * Người dùng có thể lăn chuột trong danh sách nhỏ đó
+      * Sau khi chọn xong nội dung mình cần lọc thì người dùng bấm vào đó để hiện các kết quả đã lọc
+    * Có các nút thêm sản phẩm, xóa sản phẩm, xem sản phẩm
+      * Bấm vào nút thêm sản phẩm sẽ liên kết đến trang có tính năng thêm sản phẩm 
+      * Để sử dụng nút xóa sản phẩm, trước tiên bạn phải chọn sản phẩm cần xóa nằm trong danh sách bên dưới sau đó bấm nút xóa sản phẩm, hệ thống sẽ hiện ra nút thông báo xác nhận bạn muốn xóa hay không
+      *  
 * Tạo CSDL
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
