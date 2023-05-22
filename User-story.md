@@ -44,9 +44,10 @@
       * Người dùng có thể lăn chuột trong danh sách nhỏ đó
       * Sau khi chọn xong nội dung mình cần lọc thì người dùng bấm vào đó để hiện các kết quả đã lọc
     * Có các nút thêm sản phẩm, xóa sản phẩm, xem sản phẩm
-      * Bấm vào nút thêm sản phẩm sẽ liên kết đến trang có tính năng thêm sản phẩm 
-      * Để sử dụng nút xóa sản phẩm, trước tiên bạn phải chọn sản phẩm cần xóa nằm trong danh sách bên dưới sau đó bấm nút xóa sản phẩm, hệ thống sẽ hiện ra nút thông báo xác nhận bạn muốn xóa hay không
-      *  
+      * Bấm vào nút thêm sản phẩm sẽ chuyển đến trang có tính năng thêm sản phẩm 
+      * Để sử dụng nút xóa sản phẩm, trước tiên người dùng phải chọn sản phẩm cần xóa nằm trong danh sách bên dưới sau đó bấm nút xóa sản phẩm, hệ thống sẽ hiện ra nút thông báo xác nhận bạn muốn xóa hay không, có hai nút có và không, bấm vào nút có thì hệ thống sẽ tiến hành xóa sản phẩm còn bấm vào nút không thì hệ thống sẽ hiển thị như lúc chưa bấm xóa
+      * Để sử dụng nút xem sản phẩm, trước tiên người dùng cần phải chọn sản phẩm mình muốn xem chi tiết nằm trong danh sách bên dưới sau đó bấm nút xem sản phẩm thì hệ thống sẽ chuyển đến trang hiển thị thông tin chi tiết của sản phẩm đó
+  *  
 * Tạo CSDL
 * Kiểm soát quá trình cho thuê:
   * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
