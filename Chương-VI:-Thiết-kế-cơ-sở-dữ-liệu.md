@@ -130,7 +130,12 @@
 | 7      | TONGTIEN       | DECIMAL  | NOT NULL                                           | Tổng tiền hàng nhập kho                             |
 
 
-3.14.
+3.14. Bảng tài khoản:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                           | Ý nghĩa/ghi chú                      |
+| ------ | -------------- | -------- | ----------------------------------- | ------------------------------------ |
+| 1      | USERNAME       | VARCHAR  | NOT NULL<br>Khóa chính                                    | Tên đăng nhập                        |
+| 2      | PASSWORD       | VARCHAR  | NOT NULL<br>DEFAULT 0               | Mật khẩu                             |
+| 3      | TYPE           | INT      | NOT NULL<br>DEFAULT 0               | Loại tài khoản (1: Chủ cửa hàng, 0: Nhân viên) |
 
 
 
