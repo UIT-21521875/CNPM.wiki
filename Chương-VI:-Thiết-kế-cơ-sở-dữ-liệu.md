@@ -51,6 +51,87 @@
 | 4      | NOIDUNG        | VARCHAR | NOT NULL                                           | Nội dung phiếu chăm sóc khách hàng          |
 
 
+3.6. Bảng nhân viên:
+| Thứ tự | Tên thuộc tính | Kiểu    | Ràng buộc                                                                                                                                                                                | Ý nghĩa/ghi chú                     |
+| ------ | -------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| 1      | MANV           | INT     | NOT NULL<br>Khóa chính                                                                                                                                                        | Mã nhân viên                        |
+| 2      | MATT           | INT     | NOT NULL<br>Khóa ngoại của bảng NHANVIEN tham chiếu đến khóa chính của bảng THONGTIN                                                                                                     | Mã thông tin cá nhân của nhân viên  |
+| 3      | CHUCVU         | VARCHAR | NOT NULL                                                                                                                                                                                | Vai trò/chức vụ của nhân viên       |
+| 4      | TINHTRANG      | INT     | NOT NULL<br>DEFAULT 0<br>1: Đang làm việc<br>0: Chưa làm việc                                                                                                                           | Tình trạng làm việc của nhân viên    |
+| 5      | NGBDL          | DATE    | NOT NULL                                                                                                                                                                                | Ngày bắt đầu làm việc               |
+
+
+3.7. Bảng chương trình ưu đãi:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                            | Ý nghĩa/ghi chú                   |
+| ------ | -------------- | -------- | ------------------------------------ | --------------------------------- |
+| 1      | MACTUD         | INT      | NOT NULL<br>Khóa chính              | Mã chương trình ưu đãi            |
+| 2      | TENCTUD        | VARCHAR  | NOT NULL                             | Tên chương trình ưu đãi           |
+| 3      | MOTA           | VARCHAR  | NOT NULL<br>DEFAULT N'Chưa có mô tả' | Mô tả chương trình ưu đãi         |
+| 4      | NGBD           | DATE     | NOT NULL                             | Ngày bắt đầu chương trình ưu đãi |
+| 5      | NGKT           | DATE     | NOT NULL                             | Ngày kết thúc chương trình ưu đãi |
+
+
+3.8. Bảng hóa đơn:
+| Thứ tự | Tên thuộc tính | Kiểu    | Ràng buộc                                          | Ý nghĩa/ghi chú                |
+| ------ | -------------- | ------- | -------------------------------------------------- | ------------------------------ |
+| 1      | MAHD           | INT     | NOT NULL<br>Khóa chính                            | Mã hóa đơn                     |
+| 2      | MANV           | INT     | NOT NULL<br>Khóa ngoại của bảng HOADON tham chiếu đến khóa chính của bảng NHANVIEN | Mã nhân viên                   |
+| 3      | MAKH           | INT     | NOT NULL<br>Khóa ngoại của bảng HOADON tham chiếu đến khóa chính của bảng KHACHHANG | Mã khách hàng                  |
+| 4      | MACTUD         | INT     | NOT NULL<br>Khóa ngoại của bảng HOADON tham chiếu đến khóa chính của bảng CTUUDAI   | Mã chương trình ưu đãi         |
+| 5      | NGLAPHD        | DATE    | NOT NULL                                           | Ngày lập hóa đơn               |
+| 6      | NGTRAG         | DATE    | NOT NULL                                           | Ngày trả hàng                  |
+| 7      | TONGTIEN       | DECIMAL | NOT NULL<br>DEFAULT 0                              | Tổng tiền của hóa đơn (mặc định 0) |
+
+
+3.9. Bảng chi tiết hóa đơn:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                                             | Ý nghĩa/ghi chú                   |
+| ------ | -------------- | -------- | ----------------------------------------------------- | --------------------------------- |
+| 1      | MACTHD         | INT      | NOT NULL<br>Khóa chính                               | Mã chi tiết hóa đơn               |
+| 2      | MAHD           | INT      | NOT NULL<br>Khóa ngoại của bảng CHITIETHD tham chiếu đến khóa chính của bảng HOADON | Mã hóa đơn                        |
+| 3      | MASP           | INT      | NOT NULL<br>Khóa ngoại của bảng CHITIETHD tham chiếu đến khóa chính của bảng SANPHAM | Mã sản phẩm                       |
+| 4      | COUNT          | INT      | NOT NULL<br>DEFAULT 0                                 | Số lượng sản phẩm trong chi tiết  |
+
+
+3.10. Bảng báo cáo:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                                          | Ý nghĩa/ghi chú                       |
+| ------ | -------------- | -------- | -------------------------------------------------- | ------------------------------------- |
+| 1      | MABC           | INT      | NOT NULL<br>Khóa chính                            | Mã báo cáo                             |
+| 2      | MAHD           | INT      | NOT NULL<br>Khóa ngoại của bảng BAOCAO tham chiếu đến khóa chính của bảng HOADON | Mã hóa đơn                             |
+| 3      | THANGBC        | INT      | NOT NULL                                           | Tháng báo cáo                          |
+| 4      | NGLAPBC        | DATE     | NOT NULL                                           | Ngày lập báo cáo                       |
+| 5      | DOANHTHU       | DECIMAL  | NOT NULL<br>DEFAULT 0                              | Doanh thu của báo cáo (mặc định là 0)  |
+
+
+3.11. Bảng tình trạng sản phẩm:
+| Thứ tự | Tên thuộc tính | Kiểu    | Ràng buộc    | Ý nghĩa/ghi chú    |
+| ------ | -------------- | ------- | ------------ | ------------------ |
+| 1      | MATTSP         | INT     | NOT NULL<br>Khóa chính     | Mã tình trạng sản phẩm |
+| 2      | TRANGTHAI      | VARCHAR | NOT NULL     | Trạng thái sản phẩm |
+
+
+3.12. Bảng kho:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                                          | Ý nghĩa/ghi chú                |
+| ------ | -------------- | -------- | -------------------------------------------------- | ------------------------------ |
+| 1      | MAKHO          | INT      | NOT NULL<br>Khóa chính                            | Mã thứ tự trong kho hàng                    |
+| 2      | MASP           | INT      | NOT NULL<br>Khóa ngoại của bảng KHO tham chiếu đến khóa chính của bảng SANPHAM | Mã sản phẩm                    |
+| 3      | MATTSP         | INT      | NOT NULL<br>Khóa ngoại của bảng KHO tham chiếu đến khóa chính của bảng TINHTRANGSP | Mã tình trạng sản phẩm         |
+| 4      | SOLUONG        | INT      | NOT NULL                                           | Số lượng sản phẩm trong kho    |
+
+
+3.13. Bảng nhập kho:
+| Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                                          | Ý nghĩa/ghi chú                                     |
+| ------ | -------------- | -------- | -------------------------------------------------- | --------------------------------------------------- |
+| 1      | MANK           | INT      | NOT NULL<br>Khóa chính                            | Mã nhập kho                                         |
+| 2      | MAKHO          | INT      | NOT NULL<br>Khóa ngoại của bảng NHAPKHO tham chiếu đến khóa chính của bảng KHO | Mã thứ tự kho                                              |
+| 3      | MANV           | INT      | NOT NULL<br>Khóa ngoại của bảng NHAPKHO tham chiếu đến khóa chính của bảng NHANVIEN | Mã nhân viên                                        |
+| 4      | TINHTRANG      | VARCHAR  | NOT NULL<br>DEFAULT N'Đủ hàng'                     | Tình trạng hàng nhập kho (Đủ hàng, Thiếu hàng)      |
+| 5      | NGNHAP         | DATE     | NOT NULL                                           | Ngày nhập kho                                      |
+| 6      | SOLUONG        | INT      | NOT NULL                                           | Số lượng hàng nhập kho                              |
+| 7      | TONGTIEN       | DECIMAL  | NOT NULL                                           | Tổng tiền hàng nhập kho                             |
+
+
+3.14.
+
 
 
 
