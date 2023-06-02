@@ -15,7 +15,8 @@
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/0174782b-e959-4a82-a557-2d5af333b546)
 
 * Giao diện thân thiện và dễ sử dụng: Cần có giao diện thân thiện và dễ sử dụng để người dùng có thể dễ dàng thuê trò chơi mà mình muốn.
-![image](https://github.com/UIT-21521875/CNPM/assets/96616983/c1cbb1ae-b24b-4478-ad6f-c3a391e6e007)
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/24b1f346-26c9-4a34-a869-71dcb45b5181)
+
 * Hỗ trợ khách hàng: Hỗ trợ khách hàng 24/7 để giải đáp các thắc mắc và giải quyết các vấn đề của người dùng.
 * Tính năng lưu trữ: Cung cấp tính năng lưu trữ trực tuyến để người dùng có thể lưu trữ các trò chơi mà họ đã thuê.
 * Quản lý đơn hàng: Trang web cần cung cấp tính năng quản lý đơn hàng, cho phép người dùng xem trạng thái đơn hàng, thông tin vận chuyển và thời gian nhận sản phẩm
