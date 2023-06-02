@@ -1,3 +1,6 @@
+
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/c1cbb1ae-b24b-4478-ad6f-c3a391e6e007)
+
 * Xem sản phẩm: Trang web cần cung cấp thông tin chi tiết về các sản phẩm cho thuê, bao gồm hình ảnh, mô tả, giá cả và thời gian thuê
 * Hệ thống tìm kiếm và lọc: Người dùng có thể tìm kiếm trò chơi yêu thích của mình theo tên, thể loại, nền tảng (Playstation, Xbox, Nintendo switch) và giá cả
 * Đăng ký và đăng nhập: Người dùng cần có tài khoản để đăng nhập và thuê trò chơi. Đăng ký cần có mã căn cước công dân để thực hiện bồi thường khi xảy ra trường hợp bị mất đĩa game
