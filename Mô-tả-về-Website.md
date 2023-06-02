@@ -1,4 +1,4 @@
-*Xem sản phẩm: Trang web cần cung cấp thông tin chi tiết về các sản phẩm cho thuê, bao gồm hình ảnh, mô tả, giá cả và thời gian thuê
+* Xem sản phẩm: Trang web cần cung cấp thông tin chi tiết về các sản phẩm cho thuê, bao gồm hình ảnh, mô tả, giá cả và thời gian thuê
 * Hệ thống tìm kiếm và lọc: Người dùng có thể tìm kiếm trò chơi yêu thích của mình theo tên, thể loại, nền tảng (Playstation, Xbox, Nintendo switch) và giá cả
 * Đăng ký và đăng nhập: Người dùng cần có tài khoản để đăng nhập và thuê trò chơi. Đăng ký cần có mã căn cước công dân để thực hiện bồi thường khi xảy ra trường hợp bị mất đĩa game
 *Đặt trước: Tính năng cho phép người dùng đặt trước sản phẩm mà họ muốn thuê. Họ cần chọn thời gian thuê và thời gian trả sản phẩm. Nếu sản phẩm đang được thuê, hệ thống cần hiển thị thông báo và cung cấp các lựa chọn khác cho người dùng.
