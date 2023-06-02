@@ -1,14 +1,21 @@
 
-![image](https://github.com/UIT-21521875/CNPM/assets/96616983/c1cbb1ae-b24b-4478-ad6f-c3a391e6e007)
+
 
 * Xem sản phẩm: Trang web cần cung cấp thông tin chi tiết về các sản phẩm cho thuê, bao gồm hình ảnh, mô tả, giá cả và thời gian thuê
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/97dd3882-0aea-4c7d-9d11-94902463b7f9)
+
+
 * Hệ thống tìm kiếm và lọc: Người dùng có thể tìm kiếm trò chơi yêu thích của mình theo tên, thể loại, nền tảng (Playstation, Xbox, Nintendo switch) và giá cả
+
 * Đăng ký và đăng nhập: Người dùng cần có tài khoản để đăng nhập và thuê trò chơi. Đăng ký cần có mã căn cước công dân để thực hiện bồi thường khi xảy ra trường hợp bị mất đĩa game
 *Đặt trước: Tính năng cho phép người dùng đặt trước sản phẩm mà họ muốn thuê. Họ cần chọn thời gian thuê và thời gian trả sản phẩm. Nếu sản phẩm đang được thuê, hệ thống cần hiển thị thông báo và cung cấp các lựa chọn khác cho người dùng.
 * Thanh toán trực tuyến: Người dùng có thể thanh toán trực tuyến bằng thẻ tín dụng hoặc ví điện tử để thuê trò chơi.
 * Cập nhật thông tin trò chơi: Cần cập nhật thông tin về các trò chơi mới nhất, giá thuê, số lượng account có sẵn, thời gian thuê (1 ngày, 1 tuần, 1 tháng, 3 tháng,...tối đa là 6 tháng)
-* Đánh giá và nhận xét: Người dùng có thể đánh giá (chấm trên thang điểm 10) và viết nhận xét về trò chơi mà họ đã thuê.
+* Đánh giá và nhận xét: Người dùng có thể đánh giá (từ 0-5 sao) và viết nhận xét về trò chơi mà họ đã thuê.
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/0174782b-e959-4a82-a557-2d5af333b546)
+
 * Giao diện thân thiện và dễ sử dụng: Cần có giao diện thân thiện và dễ sử dụng để người dùng có thể dễ dàng thuê trò chơi mà mình muốn.
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/c1cbb1ae-b24b-4478-ad6f-c3a391e6e007)
 * Hỗ trợ khách hàng: Hỗ trợ khách hàng 24/7 để giải đáp các thắc mắc và giải quyết các vấn đề của người dùng.
 * Tính năng lưu trữ: Cung cấp tính năng lưu trữ trực tuyến để người dùng có thể lưu trữ các trò chơi mà họ đã thuê.
 * Quản lý đơn hàng: Trang web cần cung cấp tính năng quản lý đơn hàng, cho phép người dùng xem trạng thái đơn hàng, thông tin vận chuyển và thời gian nhận sản phẩm
