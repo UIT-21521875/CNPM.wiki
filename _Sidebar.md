@@ -14,22 +14,14 @@
      - [Xem danh sách nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-nh%C3%A2n-vi%C3%AAn)
      - [Sửa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
      - [Thêm thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn)
-     - [Xóa thông tin nhân viên](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-tin-nh%C3%A2n-vi%C3%AAn) 
-  * Quản lý đơn giao hàng
-     - [Xem danh sách đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-%C4%91%C6%A1n-giao-h%C3%A0ng)
-     - [Sửa thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ADa-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng)
-     - [Thêm thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng)
-     - [Xóa thông tin đơn giao hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-tin-%C4%91%C6%A1n-giao-h%C3%A0ng) 
   * Quản lý khách hàng
      - [Xem thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Sửa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/S%E1%BB%ACA-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
      - [Thêm thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/TH%C3%8AM-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
-     - [Xóa thông tin khách hàng](https://github.com/UIT-21521875/CNPM/wiki/X%C3%93A-TH%C3%94NG-TIN-KH%C3%81CH-H%C3%80NG)
   * Quản lý sản phẩm
      - [Xem danh sách sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Xem-danh-s%C3%A1ch-s%E1%BA%A3n-ph%E1%BA%A9m)
      - [Thêm thông tin sản phẩm mới](https://github.com/UIT-21521875/CNPM/wiki/Th%C3%AAm-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m-m%E1%BB%9Bi)
      - [Chỉnh sửa thông tin sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/Ch%E1%BB%89nh-s%E1%BB%ADa-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m)
-     - [Xóa thông tin sản phẩm](https://github.com/UIT-21521875/CNPM/wiki/X%C3%B3a-th%C3%B4ng-tin-s%E1%BA%A3n-ph%E1%BA%A9m)
   * Quản lý kho
      - [Lập hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/L%E1%BA%ACP-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP-H%C3%80NG) 
      - [Xem hóa đơn nhập hàng](https://github.com/UIT-21521875/CNPM/wiki/XEM-H%C3%93A-%C4%90%C6%A0N-NH%E1%BA%ACP) 
