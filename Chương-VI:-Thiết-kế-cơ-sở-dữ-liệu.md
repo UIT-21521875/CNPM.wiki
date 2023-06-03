@@ -1,6 +1,22 @@
 ## 1. Lược đồ cơ sở dữ liệu:
 ![](https://github.com/UIT-21521875/hello/blob/master/Screenshot%202023-05-29%20152645.png)
-## 2. Danh sách các bảng và quan hệ:
+## 2. Danh sách các bảng:
+STT | TÊN BẢNG | MÔ TẢ
+-- | -- | --
+1 | [SANPHAM](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng sản phẩm
+2 | [THONGTIN](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng thông tin 
+3 | [KHACHHANG](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng khách hàng
+4 | [THELOAI](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng thể loại
+5 | [PHIEUCSKH](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng phiếu CSKH
+6 | [NHANVIEN](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng nhân viên
+7 | [CTUUDAI](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng chương trình ưu đãi
+8 | [HOADON](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng hóa đơn
+9 | [CHITIETHD](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng chi tiết hóa đơn
+10 | [BAOCAO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng báo cáo
+11 | [TINHTRANGSP](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng tình trạng sản phẩm
+12 | [KHO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng kho
+13 | [NHAPKHO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng nhập kho
+14 | [TAIKHOAN](https://github.com/UIT-21521875/CNPM/wiki/User-story)| Bảng tài khoản
 ## 3. Mô tả chi tiết từng bảng:
 3.1. Bảng sản phẩm:
 | Thứ tự | Tên thuộc tính | Kiểu     | Ràng buộc                                          | Ý nghĩa/ghi chú          |
@@ -137,23 +153,6 @@
 | 2      | PASSWORD       | VARCHAR  | NOT NULL<br>DEFAULT 0               | Mật khẩu                             |
 | 3      | TYPE           | INT      | NOT NULL<br>DEFAULT 0               | Loại tài khoản (1: Chủ cửa hàng, 0: Nhân viên) |
 
-
-STT | TÊN BẢNG | DIỄN GIẢI
--- | -- | --
-1 | [SANPHAM](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng sản phẩm
-2 | [THONGTIN](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng thông tin 
-3 | [KHACHHANG](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng khách hàng
-4 | [THELOAI](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng thể loại
-5 | [PHIEUCSKH](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng phiếu CSKH
-6 | [NHANVIEN](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng nhân viên
-7 | [CTUUDAI](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng chương trình ưu đãi
-8 | [HOADON](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng hóa đơn
-9 | [CHITIETHD](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng chi tiết hóa đơn
-10 | [BAOCAO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng báo cáo
-11 | [TINHTRANGSP](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng tình trạng sản phẩm
-12 | [KHO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng kho
-13 | [NHAPKHO](https://github.com/UIT-21521875/CNPM/wiki/User-story) | Bảng nhập kho
-14 | [TAIKHOAN](https://github.com/UIT-21521875/CNPM/wiki/User-story)| Bảng tài khoản
 
 
 
