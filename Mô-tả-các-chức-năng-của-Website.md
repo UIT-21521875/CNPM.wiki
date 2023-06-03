@@ -1,4 +1,4 @@
-# Các tính năng đã hoàn thành
+# Các chức năng đã hoàn thành
 
 * Giao diện thân thiện và dễ sử dụng: Cần có giao diện thân thiện và dễ sử dụng để người dùng có thể dễ dàng thuê trò chơi mà mình muốn.
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/24b1f346-26c9-4a34-a869-71dcb45b5181)
@@ -14,7 +14,7 @@
 * Tính năng giỏ hàng: Có thể cho phép người dùng thuê nhiều game cùng một lúc
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/051d6c0d-5d88-4118-aec9-b492468b3fc5)
 
-# Các tính năng trong tương lai
+# Các chức năng trong tương lai
 
 * Hệ thống tìm kiếm và lọc: Người dùng có thể tìm kiếm trò chơi yêu thích của mình theo tên, thể loại, nền tảng (Playstation, Xbox, Nintendo switch) và giá cả
 * Đăng ký và đăng nhập: Người dùng cần có tài khoản để đăng nhập và thuê trò chơi. Đăng ký cần có mã căn cước công dân để thực hiện bồi thường khi xảy ra trường hợp bị mất đĩa game
