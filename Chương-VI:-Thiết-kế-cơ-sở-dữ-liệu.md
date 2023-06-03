@@ -138,6 +138,35 @@
 | 3      | TYPE           | INT      | NOT NULL<br>DEFAULT 0               | Loại tài khoản (1: Chủ cửa hàng, 0: Nhân viên) |
 
 
+STT | TÊN BẢNG | DIỄN GIẢI
+-- | -- | --
+1 | [SANPHAM]() | Bảng sản phẩm
+2 | THONGTIN | Bảng thông tin 
+3 | KHACHHANG | Bảng khách hàng
+4 | THELOAI | Bảng thể loại
+5 | PHIEUCSKH | Bảng phiếu CSKH
+6 | NHANVIEN | Bảng nhân viên
+7 | CTUUDAI | Bảng chương trình ưu đãi
+8 | HOADON | Bảng hóa đơn
+9 | CHITIETHD | Bảng chi tiết hóa đơn
+10 | BAOCAO | Bảng báo cáo
+11 | TINHTRANGSP | Bảng tình trạng sản phẩm
+12 | KHO | Bảng kho
+13 | NHAPKHO | Bảng nhập kho
+14 | TAIKHOAN| Bảng tài khoản
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
