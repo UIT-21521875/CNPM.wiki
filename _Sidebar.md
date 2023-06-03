@@ -1,9 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/UIT-21521875/CNPM/wiki)
-
 **Nội Dung**
-
 * [User story](https://github.com/UIT-21521875/CNPM/wiki/User-story)
 * [Quy trình nghiệp vụ](https://github.com/UIT-21521875/CNPM/wiki/Quy-tr%C3%ACnh-nghi%E1%BB%87p-v%E1%BB%A5)
 * [Chương I: Tổng quan đồ án](https://github.com/UIT-21521875/CNPM/wiki/T%E1%BB%95ng-quan-%C4%91%E1%BB%93-%C3%A1n)
@@ -52,5 +50,4 @@
      - [Màn hình chỉnh sửa thông tin sản phẩm](https://github.com/UIT-21521875/hello/blob/master/M%C3%A0n%20h%C3%ACnh%20ch%E1%BB%89nh%20s%E1%BB%ADa%20th%C3%B4ng%20tin%20s%E1%BA%A3n%20ph%E1%BA%A9m%20(1).png)
      - [Màn hình thêm thông tin sản phẩm](https://github.com/UIT-21521875/hello/blob/master/M%C3%A0n%20h%C3%ACnh%20th%C3%AAm%20th%C3%B4ng%20tin%20c%E1%BB%A7a%20s%E1%BA%A3n%20ph%E1%BA%A9m%20(1).png)
 * [Chương VI: Thiết kế cơ sở dữ liệu](https://github.com/UIT-21521875/CNPM/wiki/Ch%C6%B0%C6%A1ng-VI:-Thi%E1%BA%BFt-k%E1%BA%BF-c%C6%A1-s%E1%BB%9F-d%E1%BB%AF-li%E1%BB%87u)
-
 * [Chương VII: Mô tả chức năng của web](https://github.com/UIT-21521875/CNPM/wiki/M%C3%B4-t%E1%BA%A3-v%E1%BB%81-Website)
