@@ -5,6 +5,8 @@
 
 * Xem sản phẩm: Trang web cần cung cấp thông tin chi tiết về các sản phẩm cho thuê, bao gồm hình ảnh, mô tả, giá cả và thời gian thuê
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/97dd3882-0aea-4c7d-9d11-94902463b7f9)
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/8381c267-2c24-4029-8b42-b2c9eb4b3d9a)
+
 
 * Đánh giá và nhận xét: Người dùng có thể đánh giá (từ 0-5 sao) và viết nhận xét về trò chơi mà họ đã thuê.
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/0174782b-e959-4a82-a557-2d5af333b546)
