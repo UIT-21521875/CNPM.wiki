@@ -1,31 +1,11 @@
-* Người thuê cần gửi yêu cầu đăng ký thuê và đặt trước trò chơi muốn thuê. Hệ thống sẽ lưu trữ thông tin này và giữ trò chơi trong vòng 12 giờ.
-
-*Số CMND/CCCD: Người thuê cần cung cấp số CMND/CCCD để tránh trường hợp mất đĩa game. Thông tin này sẽ được sử dụng để đảm bảo trách nhiệm của khách hàng và giúp tránh những vấn đề liên quan đến việc cho thuê.
-
-*Đặt cọc tiền thuê: Người thuê cần đặt cọc tiền thuê theo giá thuê thuê theo ngày. Giá thuê sẽ tùy thuộc vào bộ - tình trạng của trò chơi. Nếu thuê nhiều hơn 3 ngày, hệ thống sẽ áp dụng giá ưu đãi hơn, nếu thuê nhiều hơn 7 ngày, giá thuê ưu đãi hơn nữa và nếu thuê nhiều hơn 30 ngày sẽ áp dụng chương trình khuyến mãi.
-
-*Thời gian thuê: Thời gian thuê tối đa là 60 ngày. Người thuê cần thanh toán trước và có thể thanh toán bằng tiền mặt, ví điện tử hoặc thẻ tín dụng.
-
-*Lưu thông tin khách hàng: Hệ thống cần lưu lại thông tin khách hàng và số tiền đặt cọc để dễ dàng quản lý và xử lý các vấn đề liên quan đến việc cho thuê. Nếu khách hàng thuê càng nhiều, giá thuê càng giảm.
-
-*Trả đĩa game trước thời hạn: Nếu người thuê trả đĩa game trước thời hạn thuê, cửa hàng sẽ không trả lại tiền thuê đã thanh toán, chỉ trả lại tiền cọc.
-# Voucher, thuê bao tháng (500.000) -> thuê thoải mái game trong ds (thuê lần lượt)
-* Sẽ có tính năng hiển thị các voucher khả dụng khi thuê trực tiếp trên UI của trang web.
-* Sẽ có nơi nhập mã voucher khi thanh toán trong giỏ hàng. 
-* Thuê bao tháng: 500.000/tháng, chỉ được thuê 1 đĩa 1 lần, không giới hạn số lần thuê.
-# Giảm cọc 50% sau 3 tháng (gói thuê tháng)
-* Thêm tính năng tự động giảm cọc 50% với điều kiện khách hàng đăng kí thuê bao tháng 3 tháng liên tục.
-# Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
-* Với mỗi tài khoản sẽ được lưu số điểm tích được với mỗi ngày thuê tích thêm 1 điểm, đổi 10 điểm lấy thêm 1 ngày thuê. 
-# Cửa hàng dùng máy tính quản lý 
-* Tính năng đăng nhập
+# Tính năng đăng nhập
   * Cần phải đăng nhập hệ thống bằng một tài khoản cá nhân 
     * Người dùng phải nhập đúng tên tài khoản và mật khẩu mới đăng nhập thành công
     * Nếu tên tài khoản hoặc mật khẩu không đúng thì đăng nhập thất bại và hiển thị thông báo rằng đăng nhập thất bại
     * Người dùng có thể dùng nút ghi nhớ tài khoản để lưu lại tài khoản đã đăng nhập
     * Có nút đăng nhập để người dùng bấm vào khi đã ghi xong tên và mật khẩu của tài khoản
     * Sau khi đăng nhập thành công, hệ thống sẽ chuyển đến trang chủ của phần mềm quản lý 
-* Tính năng quản lý sản phẩm
+# Tính năng quản lý sản phẩm
   * Người dùng có trang để xem danh sách các sản phẩm
     * Người dùng truy cập trang này từ trang chủ quản lý
     * Có thanh tìm kiếm trong trang
@@ -67,7 +47,7 @@
     * Những thông tin như tên sản phẩm, thể loại, nền tảng và giá bán không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
     * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
     * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin sản phẩm  
-* Tính năng quản lý nhân viên
+# Tính năng quản lý nhân viên
   * Chỉ có chủ cửa hàng mới sử dụng được tính năng này
   * Chủ cửa hàng có trang để xem danh sách nhân viên
     * Chủ cửa hàng truy cập trang từ trang chủ của phần mềm quản lý
@@ -108,7 +88,7 @@
     * Chức vụ và tình trạng nhân viên được thiết kế thành nút khi người dùng trỏ vào sẽ hiển thị danh sách cho người dùng chọn, danh sách này có thể lăn trên dưới
     * Ngày sinh có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
     * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin nhân viên
-* Tính năng quản lý khách hàng
+# Tính năng quản lý khách hàng
   * Chủ cửa hàng và nhân viên có thể sử dụng được tính năng này
   * Chủ cửa hàng có trang để xem danh sách khách hàng
     * Chủ cửa hàng truy cập trang từ trang chủ của phần mềm quản lý
@@ -145,18 +125,117 @@
     * Những thông tin như trong đó không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
     * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
     * Ngày sinh có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
-    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin khách hàng      
-* Tạo CSDL
-* Kiểm soát quá trình cho thuê:
-  * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không.
+    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin khách hàng 
+# Tính năng quản lý đơn hàng
+  * Chủ cửa hàng và nhân viên có thể sử dụng được tính năng này
+  * Chủ cửa hàng có trang để xem danh sách đơn hàng
+    * Chủ cửa hàng truy cập trang từ trang chủ của phần mềm quản lý
+    * Có thanh tìm kiếm trong trang
+      * Tìm kiếm được quy định là theo mã hóa đơn, họ tên khách hàng và ngày lập hóa đơn
+      * Kết quả tìm kiếm sẽ hiển thị các kết quả trùng khớp nằm trong mã hóa đơn, họ tên khách hàng và ngày lập hóa đơn
+      * Người dùng có thể viết hoa hay viết thường đều có thể tìm kiếm 
+    * Có một danh sách hiển thị hóa đơn
+      * Cột mã hóa đơn thể hiện mỗi hóa đơn được phân biệt theo mã hóa đơn 
+      * Cột họ và tên hiện họ và tên của khách hàng
+      * Cột số điện thoại để hiển thị số điện thoại liên lạc của khách hàng
+      * Cột ngày lập hóa đơn thể hiện ngày hóa đơn được lập
+      * Cột tổng tiền thể hiện số tiền của hóa đơn đó
+      * Người dùng có thể lăn chuột lên xuống trong khu vực hiển thị danh sách khách hàng
+      * Lăn chỉ dừng lại khi hết khách hàng để hiển thị
+    * Có các nút thêm hóa đơn, xem thông tin chi tiết hóa đơn
+      * Bấm vào nút thêm hóa đơn sẽ chuyển đến trang có tính năng thêm hóa đơn 
+      * Để sử dụng nút xem thông tin, trước tiên người dùng cần phải chọn hóa đơn mình muốn xem chi tiết nằm trong danh sách bên dưới sau đó bấm nút xem thông tin thì hệ thống sẽ chuyển đến trang hiển thị thông tin chi tiết của hóa đơn đó
+  * Người dùng có trang để xem thông tin hóa đơn
+    * Trang này được truy cập bằng cách bấm nút xem hóa đơn tại trang xem danh sách hóa đơn
+    * Trang này thể hiện những thông tin như họ tên, căn cước công dân, số điện thoại, email, địa chỉ của khách hàng, một danh sách sản phẩm muốn thuê trong đó bao gồm mã sản phẩm, tên sản phẩm, số lượng, giá thuê và ngoài ra còn có thông tin về nhân viên lập hóa đơn, ngày lập hóa đơn, ngày trả game tổng tiền
+    * Trang có nút in để in hóa đơn đó
+    * Trang có nút cập nhật để cập nhật trạng thái của đĩa game khi khách hàng trả game
+    * Người dùng có thể bấm nút đóng ở trên cùng để thoát khỏi trang xem thông tin hóa đơn
+  * Người dùng có trang để thêm thông tin hóa đơn
+    * Trang này được truy cập bằng cách bấm nút thêm hóa đơn tại trang xem danh sách hóa đơn
+    * Giống như trang xem thông tin hóa nhưng các thông tin trong đó bị để trống để người dùng điền thông tin vào đó cũng như có các ô nhỏ để tìm sản phẩm với các thông tin như mã sản phẩm và tên sản phâm
+    * Có nút thêm để thêm sản phẩm đó vào danh sách các sản phẩm muốn thuê
+    * Bắt buộc phải điền những hết những thông tin đó
+    * Các thông tin cần phải điền đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Nếu không điền các thông tin bắt buộc, hệ thống sẽ hiển thị thông báo rằng cần phải điền các thông tin này
+    * Ngày lập hóa đơn và ngày trả game có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành điền thông tin, hệ thống sẽ tự động thoát khỏi trang thêm hóa đơn
+  * Người dùng có trang để chỉnh sửa thông tin hóa đơn
+    * Trang này được truy cập bằng cách bấm nút chỉnh sửa tại trang xem thông tin hóa đơn
+    * Giống như trang xem thông tin hóa đơn nhưng các thông tin trong đó có thể bấm vào và chỉnh sửa
+    * Những thông tin như trong đó không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
+    * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Ngày lập hóa đơn và ngày trả có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin khách hàng  
+# Tính năng quản lý nhập kho
+  * Chủ cửa hàng và nhân viên có thể sử dụng được tính năng này
+  * Chủ cửa hàng có trang để xem danh sách đơn nhập hàng
+    * Chủ cửa hàng truy cập trang từ trang chủ của phần mềm quản lý
+    * Có thanh tìm kiếm trong trang
+      * Tìm kiếm được quy định là theo mã  nhập kho, ngày nhập
+      * Kết quả tìm kiếm sẽ hiển thị các kết quả trùng khớp nằm trong mã nhập kho, ngày nhập
+      * Người dùng có thể viết hoa hay viết thường đều có thể tìm kiếm 
+    * Có một danh sách hiển thị hóa đơn nhập hàng
+      * Cột mã nhập kho thể hiện mỗi hóa đơn nhập kho được phân biệt theo mã nhập kho
+      * Cột họ và tên hiện họ và tên của nhân viên nhập
+      * Cột ngày nhập thể hiện ngày nhập hàng
+      * Cột tổng tiền thể hiện số tiền của hóa đơn nhập hàng đó
+      * Người dùng có thể lăn chuột lên xuống trong khu vực hiển thị danh sách hóa đơn nhâp hàng
+      * Lăn chỉ dừng lại khi hết khách hàng để hiển thị
+    * Có các nút thêm hóa đơn nhập hàng, xem thông tin hóa đơn nhập hàng
+      * Bấm vào nút thêm hóa đơn nhập hàng sẽ chuyển đến trang có tính năng thêm hóa đơn nhập hàng
+      * Để sử dụng nút xem thông tin, trước tiên người dùng cần phải chọn hóa đơn mình muốn xem chi tiết nằm trong danh sách bên dưới sau đó bấm nút xem thông tin thì hệ thống sẽ chuyển đến trang hiển thị thông tin chi tiết của hóa đơn đó
+  * Người dùng có trang để xem thông tin hóa đơn nhập hàng
+    * Trang này được truy cập bằng cách bấm nút xem hóa đơn tại trang xem danh sách hóa đơn nhập hàng
+    * Trang này thể hiện những thông tin như họ tên nhân viên nhập, tình trạng hàng hóa, ngày nhập, số lượng, tổng tiền
+    * Trang có nút in để in hóa đơn đó
+    * Người dùng có thể bấm nút đóng ở trên cùng để thoát khỏi trang xem thông tin hóa đơn
+  * Người dùng có trang để thêm thông tin hóa đơn
+    * Trang này được truy cập bằng cách bấm nút thêm hóa đơn tại trang xem danh sách hóa đơn
+    * Giống như trang xem thông tin hóa nhưng các thông tin trong đó bị để trống để người dùng điền thông tin vào đó
+    * Bắt buộc phải điền những hết những thông tin đó
+    * Các thông tin cần phải điền đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Nếu không điền các thông tin bắt buộc, hệ thống sẽ hiển thị thông báo rằng cần phải điền các thông tin này
+    * Ngày nhâp hàng có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành điền thông tin, hệ thống sẽ tự động thoát khỏi trang thêm hóa đơn
+  * Người dùng có trang để chỉnh sửa thông tin hóa đơn
+    * Trang này được truy cập bằng cách bấm nút chỉnh sửa tại trang xem thông tin hóa đơn
+    * Giống như trang xem thông tin hóa đơn nhưng các thông tin trong đó có thể bấm vào và chỉnh sửa
+    * Những thông tin như trong đó không được xóa để trống, chỉ có thể sửa nội dung, nếu không sẽ hiển thị thông báo lỗi
+    * Các thông tin cần phải sửa đúng định dạng, nếu không hệ thống sẽ hiển thị thông báo lỗi
+    * Ngày nhập hàng có nút hình quyển lịch bên cạnh khi trỏ vào sẽ hiện quyển lịch thu nhỏ cho người dùng dễ chọn và ghi ngày
+    * Bấm vào nút lưu sau khi đã hoàn thành sửa thông tin, hệ thống sẽ tự động thoát khỏi trang sửa thông tin khách hàng     
+# Kiểm soát quá trình cho thuê:
+  * Trạng thái của trò chơi: Hệ thống cần lưu trữ thông tin về trạng thái của trò chơi, bao gồm trò chơi đã được cho thuê hay chưa. Khi một khách hàng muốn thuê trò chơi, hệ thống cần kiểm tra trạng thái của trò chơi để xác định xem trò chơi có sẵn hay không. Khách hàng có thể thuê nhiều trò chơi cùng lúc
 
-  *Thời gian thuê: Hệ thống cần ghi nhận thông tin về thời gian thuê của khách hàng, bao gồm thời gian bắt đầu và thời gian kết thúc thuê. Khi khách hàng trả trò chơi, hệ thống sẽ tính toán thời gian thuê và tính phí theo thời gian này.
+  * Thời gian thuê: Hệ thống cần ghi nhận thông tin về thời gian thuê của khách hàng, bao gồm thời gian bắt đầu và thời gian kết thúc thuê. Khi khách hàng trả trò chơi, hệ thống sẽ tính toán thời gian thuê và tính phí theo thời gian này.
 
-  *Thời hạn thuê: Hệ thống cần giám sát thời hạn thuê của khách hàng, bao gồm thời hạn thuê tối đa và thời hạn trả trò chơi. Nếu khách hàng không trả trò chơi trước khi hết thời hạn, hệ thống sẽ tự động tính phí và thông báo cho khách hàng.
+  * Thời hạn thuê: Hệ thống cần giám sát thời hạn thuê của khách hàng, bao gồm thời hạn thuê tối đa và thời hạn trả trò chơi. Nếu khách hàng không trả trò chơi trước khi hết thời hạn, hệ thống sẽ tự động tính phí và thông báo cho khách hàng.
 
-  *Thông tin người thuê: Hệ thống cần lưu trữ thông tin về khách hàng, bao gồm tên, địa chỉ, số điện thoại và địa chỉ email. Thông tin này sẽ được sử dụng để liên lạc với khách hàng và giải quyết các vấn đề liên quan đến cho thuê.
+  * Thông tin người thuê: Hệ thống cần lưu trữ thông tin về khách hàng, bao gồm tên, địa chỉ, số điện thoại và địa chỉ email. Thông tin này sẽ được sử dụng để liên lạc với khách hàng và giải quyết các vấn đề liên quan đến cho thuê.
 
-  *Chi tiết hóa đơn: Hệ thống cần tạo và lưu trữ chi tiết hóa đơn của khách hàng, bao gồm thông tin về sản phẩm, thời gian thuê, giá thuê và số tiền đã thanh toán. Chi tiết này sẽ giúp cho việc quản lý tài chính và xử lý các vấn đề về thanh toán cho khách hàng.
+  * Chi tiết hóa đơn: Hệ thống cần tạo và lưu trữ chi tiết hóa đơn của khách hàng, bao gồm thông tin về sản phẩm, thời gian thuê, giá thuê và số tiền đã thanh toán. Chi tiết này sẽ giúp cho việc quản lý tài chính và xử lý các vấn đề về thanh toán cho khách hàng.
+  * Trả đĩa game trước thời hạn: Nếu người thuê trả đĩa game trước thời hạn thuê, cửa hàng sẽ không trả lại tiền thuê đã thanh toán, chỉ trả lại tiền cọc.
+# Hệ thống tích điểm, quy đổi điểm
+* Có hệ thống tích điểm ( 1 ngày=1 điểm, có thể cho thuê bằng điểm)
+* Hệ thống sẽ tự cộng điểm mỗi khi lập hóa đơn của khách hàng đó
+* Với mỗi tài khoản sẽ được lưu số điểm tích được với mỗi ngày thuê tích thêm 1 điểm, đổi 10 điểm lấy thêm 1 ngày thuê. 
+# Chương trình ưu đãi
+* Thuê càng nhiều giảm càng nhiều
+* Giảm theo số ngày thuê
+# Báo cáo thu chi lợi nhuận
+* Chỉ chủ cửa hàng mới sử dụng được tính năng này
+* Chủ cửa hàng có trang để hiển thị báo cáo cho chủ cửa hàng.
+* Báo cáo được thống kê theo tháng
+* Hệ thống phải hiển thị thông tin về doanh thu trong tháng qua
+* Báo cáo bao gồm mã báo cáo, mã hóa đơn, tháng báo cáo, ngày lập báo cáo, doanh thu
+# Quy trình thuê đĩa game
+* Người thuê cần gửi yêu cầu đăng ký thuê và đặt trước trò chơi muốn thuê. Hệ thống sẽ lưu trữ thông tin này và giữ trò chơi trong vòng 12 giờ.
+* Số CMND/CCCD: Người thuê cần cung cấp số CMND/CCCD để tránh trường hợp mất đĩa game. Thông tin này sẽ được sử dụng để đảm bảo trách nhiệm của khách hàng và giúp tránh những vấn đề liên quan đến việc cho thuê.
+* Đặt cọc tiền thuê: Người thuê cần đặt cọc tiền thuê theo giá thuê thuê theo ngày. Giá thuê sẽ tùy thuộc vào bộ - tình trạng của trò chơi. Nếu thuê nhiều hơn 3 ngày, hệ thống sẽ áp dụng giá ưu đãi hơn, nếu thuê nhiều hơn 7 ngày, giá thuê ưu đãi hơn nữa và nếu thuê nhiều hơn 30 ngày sẽ áp dụng chương trình khuyến mãi.
+* Thời gian thuê: Thời gian thuê tối đa là 60 ngày. Người thuê cần thanh toán trước và có thể thanh toán bằng tiền mặt, ví điện tử hoặc thẻ tín dụng.
+* Lưu thông tin khách hàng: Hệ thống cần lưu lại thông tin khách hàng và số tiền đặt cọc để dễ dàng quản lý và xử lý các vấn đề liên quan đến việc cho thuê. Nếu khách hàng thuê càng nhiều, giá thuê càng giảm.
+# Các trường hợp khác:
 * Nhập hàng mỗi khi có đĩa game mới được phát hành hoặc khi thiếu hàng đối với những game đang hot
 * Thống kê số lượng đĩa game
 * Trường hợp hết đĩa game để cho thuê thì tra cứu xem có đĩa game nào sẽ được trả trong những ngày gần đây không và hẹn khách quay trở lại sau
