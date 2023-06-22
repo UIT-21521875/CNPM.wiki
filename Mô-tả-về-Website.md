@@ -28,12 +28,12 @@ Bấm "Reviews" để xem các review về game.
 Mục đánh giá cho phép khách hàng để lại đánh giá (tối đa 5 sao) về game và bình luận tương ứng.
 Bạn chọn rating (thang điểm 5) và viết review, để lại tên và email sau đó bấm "Submit" để lưu lại review
 
-##Kiểm soát tình trạng sản phẩm
+## Kiểm soát tình trạng sản phẩm
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/bf69ba14-cc82-493e-b4bf-1155ef7d2d49)
 
 Khi sản phẩm hết hàng sẽ không cho phép người dùng "Add to cart".
 
-##Chương trình khuyến mãi sản phẩm ngắn hạn
+## Chương trình khuyến mãi sản phẩm ngắn hạn
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/79d5e6e8-e8e3-4985-95f9-a91e68367bbb)
 
 Có thể điều chỉnh được thời gian khuyến mãi qua dashboard nếu đăng nhập bằng tài khoản chủ cửa hàng hoặc nhân viên.
