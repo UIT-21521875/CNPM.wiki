@@ -14,6 +14,12 @@ Bấm vào "Need help" nếu muốn gửi phiếu yêu cầu hỗ trợ lên b�
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/f28e5cf1-9201-4d22-a82d-dee671349b87)
 
 Điền các thông tin như họ tên, email, chủ đề và mô tả chi tiết để gửi phiếu CSKH. Khách hàng sẽ nhận được câu trả lời qua email.
+## Tính năng tìm kiếm và lọc
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/62b4c88f-e3e0-473a-be7b-c9a00a6401ca)
+Bấm vào nút hình kính lúp trên thanh tiêu đề và nhập tên tựa game bạn muốn tìm.
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/d4478d59-3dfa-45a6-8f6d-7e71f3998246)
+Hiển thị kết quả sắp xếp theo sự liên quan tới từ khóa tìm kiếm.
+
 ## Chi tiết sản phẩm
 ![image](https://github.com/UIT-21521875/CNPM/assets/96616983/2cd3a2bb-47e5-40f9-a0a0-ac14b07f2333)
 
