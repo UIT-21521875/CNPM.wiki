@@ -29,7 +29,7 @@ Checkout cho phép bạn điền thông tin cá nhân để cửa hàng lưu l�
 Điền các thông tin cá nhân sau đó chọn "OK" để lưu thông tin đặt hàng lại cho cửa hàng.
 
 ## Chăm sóc khách hàng
-![image](https://github.com/UIT-21521875/hello/blob/master/362663347_308791848275243_606355300245133360_n.png)
+![image](https://github.com/UIT-21521875/hello/blob/master/Web%20capture_22-7-2023_05019_localhost.jpeg)
 
 
 Điền các thông tin như họ tên, email, chủ đề và mô tả chi tiết để gửi phiếu CSKH. Khách hàng sẽ nhận được câu trả lời qua email.
