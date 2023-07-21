@@ -28,3 +28,9 @@ Bấm "Proceed to checkout" để tiến hành thanh toán.
 Checkout cho phép bạn điền thông tin cá nhân để cửa hàng lưu lại trong cơ sở dữ liệu.
 Điền các thông tin cá nhân sau đó chọn "OK" để lưu thông tin đặt hàng lại cho cửa hàng.
 
+## Chăm sóc khách hàng
+![image](https://github.com/UIT-21521875/CNPM/assets/96616983/54aab050-be6e-4fd7-882f-9c2e8ed69c86)
+
+
+Điền các thông tin như họ tên, email, chủ đề và mô tả chi tiết để gửi phiếu CSKH. Khách hàng sẽ nhận được câu trả lời qua email.
+
